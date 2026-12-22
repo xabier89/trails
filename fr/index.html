@@ -1,0 +1,1194 @@
+<!doctype html>
+<html lang="fr" data-raiz="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TRAILS · Toutes vos conversations avec l’IA, sur votre ordinateur</title>
+    <meta name="description" content="TRAILS est une extension Chrome. Elle enregistre sur votre ordinateur vos conversations ChatGPT, Claude et Gemini, avec leurs fichiers." />
+    <meta property="og:title" content="TRAILS · Toutes vos conversations avec l’IA, sur votre ordinateur" />
+    <meta property="og:description" content="TRAILS est une extension Chrome. Elle enregistre sur votre ordinateur vos conversations ChatGPT, Claude et Gemini, avec leurs fichiers." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://xabier89.github.io/trails/recursos/portada-fr.png" />
+    <link rel="alternate" hreflang="en" href="https://xabier89.github.io/trails/">
+    <link rel="alternate" hreflang="es" href="https://xabier89.github.io/trails/es/">
+    <link rel="alternate" hreflang="fr" href="https://xabier89.github.io/trails/fr/">
+    <link rel="alternate" hreflang="de" href="https://xabier89.github.io/trails/de/">
+    <link rel="alternate" hreflang="x-default" href="https://xabier89.github.io/trails/">
+    <link rel="icon" href="../recursos/icono.svg" type="image/svg+xml" />
+    <link rel="icon" href="../recursos/icono-48.png" sizes="48x48" />
+    <link rel="stylesheet" href="../recursos/estilos.css" />
+  </head>
+  <body class="t" data-ref="root">
+    <script src="../recursos/tema.js"></script>
+
+    <header class="top">
+  <div class="w">
+    <a class="brand" href="index.html" aria-label="TRAILS, accueil"
+      ><svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="22" fill="#1FA37A"></rect>
+        <path
+          d="M17 19H45M31 19C31 31 20 29 20 39C20 45 24.5 48.5 30 48.5H37"
+          fill="none"
+          stroke="#fff"
+          stroke-width="6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        ></path>
+        <circle cx="45" cy="48.5" r="5" fill="#B9FF8C"></circle></svg
+      ><span>TR<b>AI</b>LS</span></a
+    >
+    <nav class="nav" aria-label="Sections">
+      <a href="index.html#app">L’app</a><a href="index.html#guarda">Ce qu’elle garde</a
+      ><a href="index.html#exportar">Exporter</a><a href="index.html#privacidad">Confidentialité</a
+      ><a href="support.html">Aide</a>
+    </nav>
+    <details class="idioma"><summary aria-label="Changer de langue"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>FR</span></summary><ul><li><a href="../index.html" lang="en" hreflang="en" data-idioma="en">English</a></li><li><a href="../es/index.html" lang="es" hreflang="es" data-idioma="es">Español</a></li><li><a href="../fr/index.html" lang="fr" hreflang="fr" data-idioma="fr" aria-current="true">Français</a></li><li><a href="../de/index.html" lang="de" hreflang="de" data-idioma="de">Deutsch</a></li></ul></details><button class="ib" aria-label="Passer en mode sombre" data-clic="tema" data-atr="aria-label:temaTxt">
+      <svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-si="claro"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-si="oscuro" hidden><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></svg></button
+    ><button class="ib mb" aria-label="Menu" aria-expanded="false" data-clic="menu" data-atr="aria-expanded:abierto">
+      <svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+  </div>
+  <nav class="mnav" aria-label="Menu" data-si="abierto" hidden="">
+    <a href="index.html#app" data-clic="menu">L’app</a><a href="index.html#guarda" data-clic="menu">Ce qu’elle garde</a
+    ><a href="index.html#exportar" data-clic="menu">Exporter</a><a href="index.html#privacidad" data-clic="menu">Confidentialité</a
+    ><a href="support.html">Aide</a>
+  </nav>
+</header><svg class="rail" fill="none" aria-hidden="true" data-ref="rail">
+      <defs><linearGradient id="riel" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="100"></linearGradient></defs>
+      <path data-r="d" d="M0 0" stroke="url(#riel)" stroke-width="11" stroke-linecap="round" stroke-dasharray="0 23"></path>
+      <path data-r="s" d="M0 0" stroke="url(#riel)" stroke-width="24"></path>
+      <path data-r="c" d="M0 0" stroke="#B9FF8C" stroke-width="24" stroke-linecap="round" stroke-dasharray="0 99999"></path></svg
+    ><svg class="ball" width="60" height="60" viewBox="0 0 60 60" aria-hidden="true" data-ref="ball">
+      <circle data-r="h" cx="30" cy="30" r="21" fill="var(--bg)"></circle>
+      <circle data-r="b" cx="30" cy="30" r="12" fill="#B9FF8C"></circle>
+    </svg>
+    <main>
+      <!-- Portada: título, botones y demostración -->
+      <section class="hero">
+        <div class="w">
+          <div class="hc">
+            <h1>Tous vos chats IA au même endroit.</h1>
+            <p class="lead">TRAILS est une extension Chrome. Elle enregistre sur votre ordinateur vos conversations ChatGPT, Claude et Gemini, avec leurs fichiers.</p>
+            <div class="act">
+              <a class="b lima big" href="mailto:support@kiwilator.com?subject=Pr%C3%A9venez-moi%20%C3%A0%20la%20sortie%20de%20TRAILS"
+                >Prévenez-moi à la sortie</a
+              ><a class="b borde big" href="#app">Voir l’app</a>
+            </div>
+            <p class="demo">C’est une démo pour voir. Elle ne touche pas à vos comptes.</p>
+            <ul class="ctas">
+              <li class="cta no" data-clase="c.cls">
+                <svg class="ic" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="var(--chatgpt)"/></svg><b>ChatGPT</b
+                ><button
+                  class="ok"
+                  aria-pressed="true"
+                  aria-label="ChatGPT, déconnecter de la démo"
+                  data-clic="c.tog"
+                  data-si="c.on"
+                  hidden=""
+                >
+                  <svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-si="c.fin"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-txt="c.txt">Dans TRAILS</span></button
+                ><button
+                  class="b borde s"
+                  aria-pressed="false"
+                  aria-label="Connecter ChatGPT dans la démo"
+                  data-clic="c.tog"
+                  data-si="c.off"
+                >
+                  Essayer
+                </button>
+              </li>
+              <li class="cta no" data-clase="s.cls">
+                <svg class="ic" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.88" y="1.88" width="20.24" height="20.24" rx="4.84" fill="var(--claude)"/></svg><b>Claude</b
+                ><button
+                  class="ok"
+                  aria-pressed="true"
+                  aria-label="Claude, déconnecter de la démo"
+                  data-clic="s.tog"
+                  data-si="s.on"
+                  hidden=""
+                >
+                  <svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-si="s.fin"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-txt="s.txt">Dans TRAILS</span></button
+                ><button
+                  class="b borde s"
+                  aria-pressed="false"
+                  aria-label="Connecter Claude dans la démo"
+                  data-clic="s.tog"
+                  data-si="s.off"
+                >
+                  Essayer
+                </button>
+              </li>
+              <li class="cta no" data-clase="t.cls">
+                <svg class="ic" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.58L22.34 20.96H1.66Z" fill="var(--gemini)" stroke="var(--gemini)" stroke-width="3.08" stroke-linejoin="round"/></svg><b>Gemini</b
+                ><button
+                  class="ok"
+                  aria-pressed="true"
+                  aria-label="Gemini, déconnecter de la démo"
+                  data-clic="t.tog"
+                  data-si="t.on"
+                  hidden=""
+                >
+                  <svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-si="t.fin"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-txt="t.txt">Dans TRAILS</span></button
+                ><button
+                  class="b borde s"
+                  aria-pressed="false"
+                  aria-label="Connecter Gemini dans la démo"
+                  data-clic="t.tog"
+                  data-si="t.off"
+                >
+                  Essayer
+                </button>
+              </li>
+            </ul>
+            <svg class="hmini" viewBox="0 0 350 270" fill="none" aria-hidden="true">
+              <path d="M129 26V120" stroke="var(--dot)" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 24"></path>
+              <path d="M175 26V120" stroke="var(--dot)" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 24"></path>
+              <path d="M221 26V120" stroke="var(--dot)" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 24"></path>
+              <path class="ms no" d="M129 0V116" stroke="var(--trk)" stroke-width="22" data-clase="c.cls"></path>
+              <path class="ms no" d="M175 0V116" stroke="var(--trk)" stroke-width="22" data-clase="s.cls"></path>
+              <path class="ms no" d="M221 0V116" stroke="var(--trk)" stroke-width="22" data-clase="t.cls"></path>
+              <circle cx="175" cy="180" r="78" fill="#1FA37A" stroke="var(--trk)" stroke-width="12"></circle>
+              <g transform="translate(175 180) scale(1.9) translate(-32 -33.7)" fill="none">
+                <path
+                  d="M17 19H45M31 19C31 31 20 29 20 39C20 45 24.5 48.5 30 48.5H37"
+                  stroke="#fff"
+                  stroke-width="6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+                <circle cx="45" cy="48.5" r="5" fill="#B9FF8C"></circle>
+              </g>
+              <g class="mv no" data-clase="c.cls">
+                <circle cx="129" cy="24" r="21" fill="var(--bg)"></circle>
+                <circle cx="129" cy="24" r="15" fill="var(--chatgpt)"></circle>
+              </g>
+              <g class="mv no" data-clase="s.cls">
+                <rect x="155.68" y="4.68" width="38.64" height="38.64" rx="9.24" fill="var(--bg)"></rect>
+                <rect x="161.2" y="10.2" width="27.6" height="27.6" rx="6.6" fill="var(--claude)"></rect>
+              </g>
+              <g class="mv no" data-clase="t.cls">
+                <path d="M221 4.06L242.71 40.56H199.29Z" fill="var(--bg)" stroke="var(--bg)" stroke-width="6.47" stroke-linejoin="round"></path>
+                <path d="M221 11.7L235.1 35.4H206.9Z" fill="var(--gemini)" stroke="var(--gemini)" stroke-width="4.2" stroke-linejoin="round"></path>
+              </g>
+            </svg>
+          </div>
+          <div class="hart" aria-hidden="true">
+            <svg width="620" height="860" viewBox="0 0 620 860" fill="none">
+              <g stroke="var(--dot)" stroke-width="13" stroke-linecap="round" stroke-dasharray="0 27">
+                <path d="M0 516H30A45 45 0 0 0 75 471V235A165 165 0 0 1 240 70H379A165 165 0 0 1 544 235V660"></path>
+                <path d="M0 576H30A105 105 0 0 0 135 471V235A105 105 0 0 1 240 130H379A105 105 0 0 1 484 235V660"></path>
+                <path d="M0 636H30A165 165 0 0 0 195 471V235A45 45 0 0 1 240 190H379A45 45 0 0 1 424 235V660"></path>
+              </g>
+              <g stroke="var(--trk)" stroke-width="28">
+                <path
+                  class="sol p0 no"
+                  pathLength="1"
+                  d="M0 516H30A45 45 0 0 0 75 471V235A165 165 0 0 1 240 70H379A165 165 0 0 1 544 235V660"
+                  data-clase="c.cls"
+                ></path>
+                <path
+                  class="sol p1 no"
+                  pathLength="1"
+                  d="M0 576H30A105 105 0 0 0 135 471V235A105 105 0 0 1 240 130H379A105 105 0 0 1 484 235V660"
+                  data-clase="s.cls"
+                ></path>
+                <path
+                  class="sol p2 no"
+                  pathLength="1"
+                  d="M0 636H30A165 165 0 0 0 195 471V235A45 45 0 0 1 240 190H379A45 45 0 0 1 424 235V660"
+                  data-clase="t.cls"
+                ></path>
+              </g>
+              <g stroke-width="28">
+                <path
+                  class="luz p0"
+                  pathLength="1"
+                  d="M0 516H30A45 45 0 0 0 75 471V235A165 165 0 0 1 240 70H379A165 165 0 0 1 544 235V660"
+                  stroke="var(--chatgpt)"
+                  data-clase="c.go"
+                ></path>
+                <path
+                  class="luz p1"
+                  pathLength="1"
+                  d="M0 576H30A105 105 0 0 0 135 471V235A105 105 0 0 1 240 130H379A105 105 0 0 1 484 235V660"
+                  stroke="var(--claude)"
+                  data-clase="s.go"
+                ></path>
+                <path
+                  class="luz p2"
+                  pathLength="1"
+                  d="M0 636H30A165 165 0 0 0 195 471V235A45 45 0 0 1 240 190H379A45 45 0 0 1 424 235V660"
+                  stroke="var(--gemini)"
+                  data-clase="t.go"
+                ></path>
+              </g>
+              <circle cx="484" cy="732" r="98" fill="#1FA37A" stroke="var(--trk)" stroke-width="14"></circle>
+              <circle class="aro" cx="484" cy="732" r="98" stroke="var(--chatgpt)" stroke-width="14" data-clase="c.go"></circle>
+              <circle class="aro" cx="484" cy="732" r="98" stroke="var(--claude)" stroke-width="14" data-clase="s.go"></circle>
+              <circle class="aro" cx="484" cy="732" r="98" stroke="var(--gemini)" stroke-width="14" data-clase="t.go"></circle>
+              <g transform="translate(484 732) scale(2.4) translate(-32 -33.7)" fill="none">
+                <path
+                  class="firma"
+                  pathLength="1"
+                  d="M17 19H45M31 19C31 31 20 29 20 39C20 45 24.5 48.5 30 48.5H37"
+                  stroke="#fff"
+                  stroke-width="6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+                <circle cx="45" cy="48.5" r="5" fill="#B9FF8C" data-ini="1"></circle>
+              </g></svg
+            ><i class="pk k0 no" style="background: var(--chatgpt)" data-clase="c.cls"></i
+            ><i class="pk pk2 k0 no" style="background: var(--chatgpt)" data-clase="c.cls"></i
+            ><i class="pk k1 no" style="background: var(--claude)" data-clase="s.cls"></i
+            ><i class="pk pk2 k1 no" style="background: var(--claude)" data-clase="s.cls"></i
+            ><i class="pk k2 no" style="background: var(--gemini)" data-clase="t.cls"></i
+            ><i class="pk pk2 k2 no" style="background: var(--gemini)" data-clase="t.cls"></i
+            ><span class="via v0 no" data-clase="c.cls"
+              ><svg width="68" height="68" viewBox="0 0 68 68">
+                <circle cx="34" cy="34" r="29.9" fill="var(--bg)"></circle>
+                <g class="f"><circle cx="34" cy="34" r="22" fill="var(--chatgpt)"></circle></g></svg></span
+            ><span class="via v1 no" data-clase="s.cls"
+              ><svg width="68" height="68" viewBox="0 0 68 68">
+                <rect x="6.49" y="6.49" width="55.02" height="55.02" rx="13.16" fill="var(--bg)"></rect>
+                <g class="f"><rect x="13.76" y="13.76" width="40.48" height="40.48" rx="9.68" fill="var(--claude)"></rect></g></svg></span
+            ><span class="via v2 no" data-clase="t.cls"
+              ><svg width="68" height="68" viewBox="0 0 68 68">
+                <path d="M34 6.03L64.92 58H3.08Z" fill="var(--bg)" stroke="var(--bg)" stroke-width="9.21" stroke-linejoin="round"></path>
+                <g class="f">
+                  <path
+                    d="M34 16.96L54.68 51.72H13.32Z"
+                    fill="var(--gemini)"
+                    stroke="var(--gemini)"
+                    stroke-width="6.16"
+                    stroke-linejoin="round"
+                  ></path>
+                </g></svg
+            ></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- La app: cuatro capturas con botones y flechas -->
+      <section class="sec cx" id="app" data-cross="L">
+        <div class="w">
+          <h2 class="mid">Au cœur de vos archives</h2>
+          <div class="tabs" data-ref="tabs">
+            <span class="pill" aria-hidden="true"></span
+            ><button class="tab on" aria-pressed="true" data-clase="t_guardar.cls" data-atr="aria-pressed:t_guardar.on" data-clic="t_guardar.go">
+              <svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M4 20h16"/></svg>Enregistrer</button
+            ><button class="tab" aria-pressed="false" data-clase="t_inicio.cls" data-atr="aria-pressed:t_inicio.on" data-clic="t_inicio.go">
+              <svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L21 21"/></svg>Trouver</button
+            ><button class="tab" aria-pressed="false" data-clase="t_leer.cls" data-atr="aria-pressed:t_leer.on" data-clic="t_leer.go">
+              <svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11h-9l-5 4v-4H4z"/></svg>Lire</button
+            ><button
+              class="tab"
+              aria-pressed="false"
+              data-clase="t_colecciones.cls"
+              data-atr="aria-pressed:t_colecciones.on"
+              data-clic="t_colecciones.go"
+            >
+              <svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg>Réunir
+            </button>
+          </div>
+          <div class="cap" data-si="t_guardar.on">
+            <h3>Cochez vos dossiers et passez à autre chose</h3>
+            <p>Choisissez des projets ou des chats isolés, et TRAILS les récupère avec leurs fichiers. Vous pouvez mettre en pause, annuler et reprendre un autre jour.</p>
+          </div>
+          <div class="cap" data-si="t_inicio.on" hidden="">
+            <h3>Une seule recherche pour les trois IA</h3>
+            <p>Cherchez dans tout ce que vous avez enregistré, y compris dans les messages. Filtrez par IA, par dossier ou par date.</p>
+          </div>
+          <div class="cap" data-si="t_leer.on" hidden="">
+            <h3>Lisez sans vous perdre dans le chat</h3>
+            <p>Passez de question en question, surlignez ce qui vous sert et laissez des notes à côté.</p>
+          </div>
+          <div class="cap" data-si="t_colecciones.on" hidden="">
+            <h3>Classez par thème, pas par marque</h3>
+            <p>Une collection mélange des chats de ChatGPT, Claude et Gemini. Chaque IA a aussi la sienne, qui se remplit toute seule.</p>
+          </div>
+          <div class="shot vc">
+            <div class="ven">
+              <div class="vbar" aria-hidden="true"><i></i><i></i><i></i><span>Capture de l’extension<em> avec des conversations fictives</em></span></div>
+              <img
+                class="es"
+                src="../recursos/capturas/fr/pc-guardar-claro.webp"
+                alt="L’écran Enregistrer de TRAILS, avec la liste des dossiers ChatGPT"
+                width="2016"
+                height="1152"
+                data-ref="img"
+                data-atr="src:captura alt:capturaAlt"
+              /><img
+                class="mo"
+                src="../recursos/capturas/fr/movil-guardar-claro.webp"
+                alt="L’écran Enregistrer de TRAILS, avec la liste des dossiers ChatGPT"
+                width="860"
+                height="960"
+                data-ref="imgM"
+                data-atr="src:capturaMovil alt:capturaAlt"
+              />
+            </div>
+            <button class="fle fa" aria-label="Capture précédente" data-clic="ant"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button
+            ><button class="fle fs" aria-label="Capture suivante" data-clic="sig"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+          <p class="fine solo-m">Les conversations de la capture sont fictives.</p>
+        </div>
+      </section>
+
+      <!-- Tabla: qué se guarda de cada IA -->
+      <section class="sec cx" id="guarda" data-cross="R">
+        <div class="w">
+          <h2>Ce qui est enregistré pour chacune</h2>
+          <p class="lead">Là où il y a une ligne, TRAILS le récupère. Là où il y a des points, ce n’est pas possible.</p>
+          <table class="vias">
+            <thead>
+              <tr>
+                <th scope="col" style="width: 52%"><span class="vh">Ce qui est enregistré</span></th>
+                <th scope="col" class="k chatgpt" style="width: 16%">
+                  <div class="hdp"><svg class="ic" width="52" height="52" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="var(--chatgpt)"/></svg><span>ChatGPT</span></div>
+                </th>
+                <th scope="col" class="k claude" style="width: 16%">
+                  <div class="hdp"><svg class="ic" width="52" height="52" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.88" y="1.88" width="20.24" height="20.24" rx="4.84" fill="var(--claude)"/></svg><span>Claude</span></div>
+                </th>
+                <th scope="col" class="k gemini" style="width: 16%">
+                  <div class="hdp"><svg class="ic" width="52" height="52" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.58L22.34 20.96H1.66Z" fill="var(--gemini)" stroke="var(--gemini)" stroke-width="3.08" stroke-linejoin="round"/></svg><span>Gemini</span></div>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">
+                  <div class="fi">
+                    <svg class="ic" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11h-9l-5 4v-4H4z"/></svg>
+                    <details class="plg" data-p="0" open="">
+                      <summary><b>Le chat <i class="nw">ouvert<svg class="mas ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></i></b></summary>
+                      <span>Vos questions et ses réponses, mise en forme intacte.</span>
+                    </details>
+                  </div>
+                </th>
+                <td class="chatgpt si">
+                  <span class="vh">Oui</span
+                  ><svg class="nd" width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+                    <circle cx="27" cy="27" r="25.2" fill="var(--bg)"></circle>
+                    <circle cx="27" cy="27" r="18" fill="var(--chatgpt)"></circle>
+                  </svg>
+                </td>
+                <td class="claude si">
+                  <span class="vh">Oui</span
+                  ><svg class="nd" width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+                    <rect x="3.82" y="3.82" width="46.37" height="46.37" rx="11.09" fill="var(--bg)"></rect>
+                    <rect x="10.44" y="10.44" width="33.12" height="33.12" rx="7.92" fill="var(--claude)"></rect>
+                  </svg>
+                </td>
+                <td class="gemini si">
+                  <span class="vh">Oui</span
+                  ><svg class="nd" width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+                    <path d="M27 4.27L53.06 48.07H0.94Z" fill="var(--bg)" stroke="var(--bg)" stroke-width="7.76" stroke-linejoin="round"></path>
+                    <path
+                      d="M27 13.24L43.92 41.68H10.08Z"
+                      fill="var(--gemini)"
+                      stroke="var(--gemini)"
+                      stroke-width="5.04"
+                      stroke-linejoin="round"
+                    ></path>
+                  </svg>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <div class="fi">
+                    <svg class="ic" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4zM4 16l5-5 4 4 2-2 5 4"/></svg>
+                    <details class="plg" data-p="0" open="">
+                      <summary><b>Les <i class="nw">images<svg class="mas ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></i></b></summary>
+                      <span>Celles que vous avez envoyées et celles créées par l’IA, si elles existent encore.</span>
+                    </details>
+                  </div>
+                </th>
+                <td class="chatgpt si">
+                  <span class="vh">Oui</span
+                  ><svg class="nd" width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+                    <circle cx="27" cy="27" r="25.2" fill="var(--bg)"></circle>
+                    <circle cx="27" cy="27" r="18" fill="var(--chatgpt)"></circle>
+                  </svg>
+                </td>
+                <td class="claude si">
+                  <span class="vh">Oui</span
+                  ><svg class="nd" width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+                    <rect x="3.82" y="3.82" width="46.37" height="46.37" rx="11.09" fill="var(--bg)"></rect>
+                    <rect x="10.44" y="10.44" width="33.12" height="33.12" rx="7.92" fill="var(--claude)"></rect>
+                  </svg>
+                </td>
+                <td class="gemini si ult">
+                  <span class="vh">Oui</span
+                  ><svg class="nd" width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+                    <path d="M27 4.27L53.06 48.07H0.94Z" fill="var(--bg)" stroke="var(--bg)" stroke-width="7.76" stroke-linejoin="round"></path>
+                    <path
+                      d="M27 13.24L43.92 41.68H10.08Z"
+                      fill="var(--gemini)"
+                      stroke="var(--gemini)"
+                      stroke-width="5.04"
+                      stroke-linejoin="round"
+                    ></path>
+                  </svg>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <div class="fi">
+                    <svg class="ic" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>
+                    <details class="plg" data-p="0" open="">
+                      <summary><b>Les pièces <i class="nw">jointes<svg class="mas ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></i></b></summary>
+                      <span>De certaines pièces jointes, Claude ne garde que le texte. TRAILS l’enregistre et vous le signale.</span>
+                    </details>
+                  </div>
+                </th>
+                <td class="chatgpt si">
+                  <span class="vh">Oui</span
+                  ><svg class="nd" width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+                    <circle cx="27" cy="27" r="25.2" fill="var(--bg)"></circle>
+                    <circle cx="27" cy="27" r="18" fill="var(--chatgpt)"></circle>
+                  </svg>
+                </td>
+                <td class="claude si">
+                  <span class="vh">Oui</span
+                  ><svg class="nd" width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+                    <rect x="3.82" y="3.82" width="46.37" height="46.37" rx="11.09" fill="var(--bg)"></rect>
+                    <rect x="10.44" y="10.44" width="33.12" height="33.12" rx="7.92" fill="var(--claude)"></rect>
+                  </svg>
+                </td>
+                <td class="gemini no"><span class="vh">Non</span></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <div class="fi">
+                    <svg class="ic" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5v5h5M4.6 10A8 8 0 1 1 4 13.5M12 8v4.500l3 2"/></svg>
+                    <details class="plg" data-p="0" open="">
+                      <summary><b>Tout <i class="nw">l’historique<svg class="mas ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></i></b></summary>
+                      <span>Prenez-le en entier ou cochez seulement les chats qui comptent.</span>
+                    </details>
+                  </div>
+                </th>
+                <td class="chatgpt si">
+                  <span class="vh">Oui</span
+                  ><svg class="nd" width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+                    <circle cx="27" cy="27" r="25.2" fill="var(--bg)"></circle>
+                    <circle cx="27" cy="27" r="18" fill="var(--chatgpt)"></circle>
+                  </svg>
+                </td>
+                <td class="claude si">
+                  <span class="vh">Oui</span
+                  ><svg class="nd" width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+                    <rect x="3.82" y="3.82" width="46.37" height="46.37" rx="11.09" fill="var(--bg)"></rect>
+                    <rect x="10.44" y="10.44" width="33.12" height="33.12" rx="7.92" fill="var(--claude)"></rect>
+                  </svg>
+                </td>
+                <td class="gemini no"><span class="vh">Non</span></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <div class="fi">
+                    <svg class="ic" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h6l2 2h10v11H3z"/></svg>
+                    <details class="plg" data-p="0" open="">
+                      <summary><b>Les <i class="nw">projets<svg class="mas ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></i></b></summary>
+                      <span>Avec leurs instructions, leurs fichiers et tous leurs chats.</span>
+                    </details>
+                  </div>
+                </th>
+                <td class="chatgpt si">
+                  <span class="vh">Oui</span
+                  ><svg class="nd" width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+                    <circle cx="27" cy="27" r="25.2" fill="var(--bg)"></circle>
+                    <circle cx="27" cy="27" r="18" fill="var(--chatgpt)"></circle>
+                  </svg>
+                </td>
+                <td class="claude si">
+                  <span class="vh">Oui</span
+                  ><svg class="nd" width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+                    <rect x="3.82" y="3.82" width="46.37" height="46.37" rx="11.09" fill="var(--bg)"></rect>
+                    <rect x="10.44" y="10.44" width="33.12" height="33.12" rx="7.92" fill="var(--claude)"></rect>
+                  </svg>
+                </td>
+                <td class="gemini no"><span class="vh">Non</span></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <div class="fi">
+                    <svg class="ic" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V3M6 17h3a7 7 0 0 0 7-7V8"/><circle cx="16" cy="5" r="2.4"/></svg>
+                    <details class="plg" data-p="0" open="">
+                      <summary><b>Toutes les <i class="nw">versions<svg class="mas ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></i></b></summary>
+                      <span>Y compris les réponses écartées en en demandant une autre.</span>
+                    </details>
+                  </div>
+                </th>
+                <td class="chatgpt si">
+                  <span class="vh">Oui</span
+                  ><svg class="nd" width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+                    <circle cx="27" cy="27" r="25.2" fill="var(--bg)"></circle>
+                    <circle cx="27" cy="27" r="18" fill="var(--chatgpt)"></circle>
+                  </svg>
+                </td>
+                <td class="claude si">
+                  <span class="vh">Oui</span
+                  ><svg class="nd" width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+                    <rect x="3.82" y="3.82" width="46.37" height="46.37" rx="11.09" fill="var(--bg)"></rect>
+                    <rect x="10.44" y="10.44" width="33.12" height="33.12" rx="7.92" fill="var(--claude)"></rect>
+                  </svg>
+                </td>
+                <td class="gemini no"><span class="vh">Non</span></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <div class="fi">
+                    <svg class="ic" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 11h16M8 3v4M16 3v4"/></svg>
+                    <details class="plg" data-p="0" open="">
+                      <summary><b>Les <i class="nw">nouveautés<svg class="mas ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></i></b></summary>
+                      <span>Fixez une heure et TRAILS les enregistre pour vous, si Chrome est ouvert à ce moment-là.</span>
+                    </details>
+                  </div>
+                </th>
+                <td class="chatgpt si ult">
+                  <span class="vh">Oui</span
+                  ><svg class="nd" width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+                    <circle cx="27" cy="27" r="25.2" fill="var(--bg)"></circle>
+                    <circle cx="27" cy="27" r="18" fill="var(--chatgpt)"></circle>
+                  </svg>
+                </td>
+                <td class="claude si ult">
+                  <span class="vh">Oui</span
+                  ><svg class="nd" width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+                    <rect x="3.82" y="3.82" width="46.37" height="46.37" rx="11.09" fill="var(--bg)"></rect>
+                    <rect x="10.44" y="10.44" width="33.12" height="33.12" rx="7.92" fill="var(--claude)"></rect>
+                  </svg>
+                </td>
+                <td class="gemini no"><span class="vh">Non</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Las cuatro fichas de color -->
+      <section class="sec" id="caminos">
+        <div class="w">
+          <h2>Et bien plus encore</h2>
+          <p class="lead">Quatre choses que l’historique de votre IA ne facilite pas.</p>
+          <div class="cards desl" tabindex="0" role="group" aria-label="Avantages, faites glisser pour en voir plus">
+            <article class="card g7">
+              <svg class="art" viewBox="0 0 640 260" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+                <path d="M290 130H760" stroke="var(--dot)" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 25"></path>
+                <path
+                  d="M110 130L214 130A36 36 0 0 0 250 94L250 94A36 36 0 0 1 286 58L760 58"
+                  stroke="var(--dot)"
+                  stroke-width="12"
+                  stroke-linecap="round"
+                  stroke-dasharray="0 25"
+                ></path>
+                <path
+                  d="M110 130L214 130A36 36 0 0 1 250 166L250 166A36 36 0 0 0 286 202L760 202"
+                  stroke="var(--dot)"
+                  stroke-width="12"
+                  stroke-linecap="round"
+                  stroke-dasharray="0 25"
+                ></path>
+                <path d="M-60 130H205" stroke="var(--trk)" stroke-width="26"></path>
+                <circle cx="450" cy="58" r="19.6" fill="var(--bg)"></circle>
+                <circle cx="450" cy="58" r="14" fill="var(--offi)"></circle>
+                <circle cx="450" cy="130" r="19.6" fill="var(--bg)"></circle>
+                <circle cx="450" cy="130" r="14" fill="var(--offi)"></circle>
+                <circle cx="450" cy="202" r="19.6" fill="var(--bg)"></circle>
+                <circle cx="450" cy="202" r="14" fill="var(--offi)"></circle>
+                <g class="rama r1">
+                  <path
+                    d="M110 130L214 130A36 36 0 0 0 250 94L250 94A36 36 0 0 1 286 58L760 58"
+                    pathLength="1"
+                    stroke="var(--bg)"
+                    stroke-width="42"
+                  ></path>
+                  <path
+                    d="M110 130L214 130A36 36 0 0 0 250 94L250 94A36 36 0 0 1 286 58L760 58"
+                    pathLength="1"
+                    stroke="var(--trk)"
+                    stroke-width="26"
+                  ></path>
+                  <g class="rn">
+                    <circle cx="450" cy="58" r="32.2" fill="var(--bg)"></circle>
+                    <circle cx="450" cy="58" r="23" fill="var(--chatgpt)"></circle>
+                  </g>
+                </g>
+                <g class="rama r2">
+                  <path d="M110 130H760" pathLength="1" stroke="var(--bg)" stroke-width="42"></path>
+                  <path d="M110 130H760" pathLength="1" stroke="var(--trk)" stroke-width="26"></path>
+                  <g class="rn">
+                    <circle cx="450" cy="130" r="32.2" fill="var(--bg)"></circle>
+                    <circle cx="450" cy="130" r="23" fill="var(--chatgpt)"></circle>
+                  </g>
+                </g>
+                <g class="rama r0">
+                  <path
+                    d="M110 130L214 130A36 36 0 0 1 250 166L250 166A36 36 0 0 0 286 202L760 202"
+                    pathLength="1"
+                    stroke="var(--bg)"
+                    stroke-width="42"
+                  ></path>
+                  <path
+                    d="M110 130L214 130A36 36 0 0 1 250 166L250 166A36 36 0 0 0 286 202L760 202"
+                    pathLength="1"
+                    stroke="var(--trk)"
+                    stroke-width="26"
+                  ></path>
+                  <g class="rn">
+                    <circle cx="450" cy="202" r="32.2" fill="var(--bg)"></circle>
+                    <circle cx="450" cy="202" r="23" fill="var(--chatgpt)"></circle>
+                  </g>
+                </g>
+                <circle cx="110" cy="130" r="32.2" fill="var(--bg)"></circle>
+                <circle cx="110" cy="130" r="23" fill="var(--chatgpt)"></circle>
+              </svg>
+              <div class="bd">
+                <h3>Ne perdez aucune version</h3>
+                <p>Si vous avez demandé une autre réponse, TRAILS les garde toutes. Vous les voyez ensemble et suivez celle que vous voulez.</p>
+              </div>
+            </article>
+            <article class="card g5">
+              <svg class="art" viewBox="0 0 460 260" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+                <path d="M-60 138L178 138A54 54 0 0 0 232 84L232 -60" stroke="var(--trk)" stroke-width="22"></path>
+                <path d="M-60 176L178 176A92 92 0 0 0 270 84L270 -60" stroke="var(--trk)" stroke-width="22"></path>
+                <path d="M-60 214L178 214A130 130 0 0 0 308 84L308 -60" stroke="var(--trk)" stroke-width="22"></path>
+                <g class="va c0">
+                  <circle cx="0" cy="0" r="25.2" fill="var(--bg)"></circle>
+                  <circle cx="0" cy="0" r="18" fill="var(--chatgpt)"></circle>
+                </g>
+                <g class="va c1">
+                  <rect x="-23.18" y="-23.18" width="46.37" height="46.37" rx="11.09" fill="var(--bg)"></rect>
+                  <rect x="-16.56" y="-16.56" width="33.12" height="33.12" rx="7.92" fill="var(--claude)"></rect>
+                </g>
+                <g class="va c2">
+                  <path d="M0 -23.73L26.06 20.07H-26.06Z" fill="var(--bg)" stroke="var(--bg)" stroke-width="7.76" stroke-linejoin="round"></path>
+                  <path
+                    d="M0 -14.76L16.92 13.68H-16.92Z"
+                    fill="var(--gemini)"
+                    stroke="var(--gemini)"
+                    stroke-width="5.04"
+                    stroke-linejoin="round"
+                  ></path>
+                </g>
+              </svg>
+              <div class="bd">
+                <h3>Réunissez plusieurs IA</h3>
+                <p>Rassemblez dans une collection les chats de ChatGPT, Claude et Gemini sur un même thème.</p>
+              </div>
+            </article>
+            <article class="card g5">
+              <svg class="art" viewBox="0 0 460 260" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+                <path d="M-60 76L175 76A55 55 0 0 1 230 131L230 131A55 55 0 0 0 285 186L540 186" stroke="var(--claude)" stroke-width="26"></path>
+                <path
+                  d="M-60 76L175 76A55 55 0 0 1 230 131L230 131A55 55 0 0 0 285 186L540 186"
+                  stroke="var(--chatgpt)"
+                  stroke-width="26"
+                  pathLength="100"
+                  stroke-dasharray="50 100"
+                ></path>
+                <g class="ho h0">
+                  <circle cx="0" cy="0" r="33.6" fill="var(--bg)"></circle>
+                  <circle cx="0" cy="0" r="24" fill="var(--chatgpt)"></circle>
+                </g>
+                <g class="ho h1">
+                  <rect x="-30.91" y="-30.91" width="61.82" height="61.82" rx="14.78" fill="var(--bg)"></rect>
+                  <rect x="-22.08" y="-22.08" width="44.16" height="44.16" rx="10.56" fill="var(--claude)"></rect>
+                </g>
+              </svg>
+              <div class="bd">
+                <h3>Continuez avec une autre IA</h3>
+                <p>Passez une conversation et ses fichiers à une autre IA et poursuivez sans repartir de zéro.</p>
+              </div>
+            </article>
+            <article class="card g7">
+              <svg class="art" viewBox="0 0 640 260" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+                <path d="M-60 130H286M366 130H760" stroke="var(--trk)" stroke-width="26"></path>
+                <path class="pte" d="M280 130H372" stroke="var(--trk)" stroke-width="26"></path>
+                <g class="bar" stroke="var(--ink)" stroke-width="6" stroke-linecap="round">
+                  <path d="M286 104v52"></path>
+                  <path d="M366 104v52"></path>
+                </g>
+                <g transform="translate(0 130)">
+                  <g class="tri">
+                    <path d="M0 -30.04L33.29 25.92H-33.29Z" fill="var(--bg)" stroke="var(--bg)" stroke-width="9.92" stroke-linejoin="round"></path>
+                    <path
+                      d="M0 -18.86L21.62 17.48H-21.62Z"
+                      fill="var(--gemini)"
+                      stroke="var(--gemini)"
+                      stroke-width="6.44"
+                      stroke-linejoin="round"
+                    ></path>
+                  </g>
+                </g>
+              </svg>
+              <div class="bd">
+                <h3>Vous savez toujours ce qui manque</h3>
+                <p>Si un fichier a expiré ou si l’IA l’a supprimé, TRAILS vous dit lequel et réessaie ceux qui peuvent encore être récupérés.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Exportar: bloque negro con los formatos -->
+      <section class="sec cx" id="exportar" data-cross="L">
+        <div class="w">
+          <div class="neg">
+            <div class="cab">
+              <h2>Emportez tout, quand vous voulez</h2>
+              <p class="lead">Exportez un chat, une sélection ou tout le dossier. Et si vous changez d’ordinateur, TRAILS réimporte ses ZIP et ses JSON.</p>
+            </div>
+            <ul class="hojas desl" tabindex="0" aria-label="Formats, faites glisser pour en voir plus">
+              <li class="">
+                <b>.html</b>
+                <div>
+                  <h3>HTML</h3>
+                  <p>Une page web avec les images incluses. S’ouvre hors ligne.</p>
+                </div>
+              </li>
+              <li class="">
+                <b>.md</b>
+                <div>
+                  <h3>Markdown</h3>
+                  <p>Du texte mis en forme pour Obsidian, Notion et d’autres apps.</p>
+                </div>
+              </li>
+              <li class="">
+                <b>.pdf</b>
+                <div>
+                  <h3>PDF</h3>
+                  <p>Avec la fenêtre d’impression de Chrome.</p>
+                </div>
+              </li>
+              <li class="">
+                <b>.docx</b>
+                <div>
+                  <h3>Word</h3>
+                  <p>Texte, titres et code. Les images sont à part, dans le ZIP.</p>
+                </div>
+              </li>
+              <li class="">
+                <b>.txt</b>
+                <div>
+                  <h3>Texte</h3>
+                  <p>Juste les mots, sans mise en forme.</p>
+                </div>
+              </li>
+              <li class="">
+                <b>.json</b>
+                <div>
+                  <h3>JSON</h3>
+                  <p>Toutes les données, avec chaque version de chaque chat.</p>
+                </div>
+              </li>
+              <li class="zip">
+                <b>.zip</b>
+                <div>
+                  <h3>ZIP complet</h3>
+                  <p>HTML, Markdown, JSON et les fichiers originaux.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Privacidad: resumen -->
+      <section class="sec" id="privacidad">
+        <div class="w">
+          <div class="pv">
+            <div>
+              <h2>Tout reste sur votre ordinateur</h2>
+              <p class="lead">Vos chats vont de l’IA à la base de données locale de votre Chrome. Aucun serveur à nous sur le trajet.</p>
+              <a class="b menta" href="privacy.html">Lire la politique de confidentialité</a>
+            </div>
+            <svg class="art" viewBox="0 0 520 400" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+              <path d="M44 230H250" stroke="var(--trk)" stroke-width="22" stroke-linecap="round"></path>
+              <path d="M44 270H250" stroke="var(--trk)" stroke-width="22" stroke-linecap="round"></path>
+              <path d="M44 310H250" stroke="var(--trk)" stroke-width="22" stroke-linecap="round"></path>
+              <g transform="translate(0 230)">
+                <g class="en e0">
+                  <circle cx="0" cy="0" r="22.4" fill="var(--bg)"></circle>
+                  <circle cx="0" cy="0" r="16" fill="var(--chatgpt)"></circle>
+                </g>
+              </g>
+              <g transform="translate(0 270)">
+                <g class="en e1">
+                  <rect x="-20.61" y="-20.61" width="41.22" height="41.22" rx="9.86" fill="var(--bg)"></rect>
+                  <rect x="-14.72" y="-14.72" width="29.44" height="29.44" rx="7.04" fill="var(--claude)"></rect>
+                </g>
+              </g>
+              <g transform="translate(0 310)">
+                <g class="en e2">
+                  <path d="M0 -21.2L23.16 17.73H-23.16Z" fill="var(--bg)" stroke="var(--bg)" stroke-width="6.9" stroke-linejoin="round"></path>
+                  <path
+                    d="M0 -13.12L15.04 12.16H-15.04Z"
+                    fill="var(--gemini)"
+                    stroke="var(--gemini)"
+                    stroke-width="4.48"
+                    stroke-linejoin="round"
+                  ></path>
+                </g>
+              </g>
+              <path d="M270 200V142" stroke="var(--trk)" stroke-width="26"></path>
+              <path d="M270 10V94" stroke="var(--dot)" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 24"></path>
+              <circle class="bote" cx="270" cy="190" r="9" fill="#1FA37A"></circle>
+              <g class="tope" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"><path d="M246 142h48M246 112h48"></path></g>
+              <circle cx="270" cy="270" r="98" fill="var(--bg)" stroke="var(--trk)" stroke-width="14"></circle>
+              <g transform="translate(270 270) scale(2.4) translate(-32 -33.7)" fill="none">
+                <path
+                  d="M17 19H45M31 19C31 31 20 29 20 39C20 45 24.5 48.5 30 48.5H37"
+                  stroke="var(--sign)"
+                  stroke-width="6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+                <circle cx="45" cy="48.5" r="5" fill="#B9FF8C"></circle>
+              </g>
+              <text x="312" y="54" fill="var(--ink)" font-size="21" font-weight="700" letter-spacing="-.4">Notre serveur</text>
+              <text x="312" y="81" fill="var(--mut)" font-size="19">N’existe pas</text>
+              <text x="392" y="265" fill="var(--ink)" font-size="21" font-weight="700" letter-spacing="-.4">Votre Chrome</text>
+              <text x="392" y="292" fill="var(--mut)" font-size="19">Tout finit ici</text>
+            </svg>
+          </div>
+          <ul class="facts">
+            <li>
+              <details class="plg" data-p="0" open="">
+                <summary>
+                  <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg><span>Pas de nouveau compte</span></h3>
+                  <svg
+                    class="mas ch"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.500"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 9l6 6 6-6"></path>
+                  </svg>
+                </summary>
+                <p>Elle utilise la session déjà ouverte dans chaque IA. Elle ne demande ni n’enregistre aucun mot de passe.</p>
+              </details>
+            </li>
+            <li>
+              <details class="plg" data-p="0" open="">
+                <summary>
+                  <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.500-3.200 7.600-8 9-4.800-1.400-8-4.500-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg><span>Une permission à la fois</span></h3>
+                  <svg
+                    class="mas ch"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.500"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 9l6 6 6-6"></path>
+                  </svg>
+                </summary>
+                <p>Chrome vous demande pour chaque site au moment de le connecter. Déconnectez-le et la permission est retirée.</p>
+              </details>
+            </li>
+            <li>
+              <details class="plg" data-p="0" open="">
+                <summary>
+                  <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-6M12 20V9M19 20V5M3 4l18 17"/></svg><span>Ni pub ni statistiques</span></h3>
+                  <svg
+                    class="mas ch"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.500"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 9l6 6 6-6"></path>
+                  </svg>
+                </summary>
+                <p>Nous ne mesurons pas ce que vous faites, ne vendons pas de données et n’entraînons rien avec vos chats.</p>
+              </details>
+            </li>
+            <li>
+              <details class="plg" data-p="0" open="">
+                <summary>
+                  <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4"/></svg><span>Ne parle qu’à votre IA</span></h3>
+                  <svg
+                    class="mas ch"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.500"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 9l6 6 6-6"></path>
+                  </svg>
+                </summary>
+                <p>TRAILS se connecte à l’IA de votre choix pour récupérer vos chats. Rien ne nous parvient.</p>
+              </details>
+            </li>
+            <li class="ojo">
+              <details class="plg" data-p="0" open="">
+                <summary>
+                  <h3><svg class="ic tn" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11h14v9H5zM8 11V7.500a4 4 0 0 1 7.700-1.500"/></svg><span>Attention, rien n’est chiffré</span></h3>
+                  <svg
+                    class="mas ch"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.500"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 9l6 6 6-6"></path>
+                  </svg>
+                </summary>
+                <p>Toute personne utilisant votre profil Chrome peut lire les archives. Il en va de même pour vos exports.</p>
+              </details>
+            </li>
+            <li class="ojo">
+              <details class="plg" data-p="0" open="">
+                <summary>
+                  <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg><span>Avant de désinstaller</span></h3>
+                  <svg
+                    class="mas ch"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.500"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 9l6 6 6-6"></path>
+                  </svg>
+                </summary>
+                <p>Désinstaller efface ce qui est enregistré. Exportez d’abord un ZIP complet. Vos chats d’origine ne sont pas touchés.</p>
+              </details>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Solo para uso personal -->
+      <section class="sec cx" id="uso" data-cross="R">
+        <div class="w">
+          <div class="negro">
+            <h2 class="gig">Usage personnel uniquement</h2>
+            <p class="lead">TRAILS sert à enregistrer vos propres chats, de vos propres comptes, sur votre ordinateur. Nous sommes contre son utilisation pour tout ceci :</p>
+            <ul class="noes">
+              <li>
+                <svg width="34" height="34" viewBox="0 0 64 64" fill="none" stroke-width="10" stroke-linecap="round" aria-hidden="true">
+                  <path pathLength="1" d="M12 12L52 52"></path>
+                  <path pathLength="1" d="M52 12L12 52"></path></svg
+                ><span>Entraîner des modèles d’intelligence artificielle.</span>
+              </li>
+              <li>
+                <svg width="34" height="34" viewBox="0 0 64 64" fill="none" stroke-width="10" stroke-linecap="round" aria-hidden="true">
+                  <path pathLength="1" d="M12 12L52 52"></path>
+                  <path pathLength="1" d="M52 12L12 52"></path></svg
+                ><span>Prendre les données, chats ou comptes d’autrui.</span>
+              </li>
+              <li>
+                <svg width="34" height="34" viewBox="0 0 64 64" fill="none" stroke-width="10" stroke-linecap="round" aria-hidden="true">
+                  <path pathLength="1" d="M12 12L52 52"></path>
+                  <path pathLength="1" d="M52 12L12 52"></path></svg
+                ><span>Extraire du contenu en masse à toute autre fin.</span>
+              </li>
+            </ul>
+            <p class="ind">TRAILS vous le rappelle avant le premier enregistrement. Elle est indépendante : OpenAI, Anthropic et Google ne la développent ni ne l’approuvent, et c’est à vous de respecter les conditions de chaque service.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Preguntas -->
+      <section class="sec" id="preguntas">
+        <div class="w">
+          <div class="cab">
+            <h2>Questions</h2>
+            <p class="lead">Si la vôtre n’y est pas, consultez la <a class="ln" href="support.html">page d’aide</a>.</p>
+          </div>
+          <div class="faq">
+            <div>
+              <details open="">
+                <summary>
+                  <span>Tout est-il toujours enregistré ?</span
+                  ><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+                    <circle cx="20" cy="20" r="20" fill="var(--ink)"></circle>
+                    <path d="M20 12v16M12 20h16" stroke="var(--bg)" stroke-width="3" stroke-linecap="round"></path>
+                  </svg>
+                </summary>
+                <p>Pas toujours. Certains fichiers expirent ou l’IA ne les conserve plus. TRAILS ne marque une conversation comme complète qu’après avoir vérifié ses messages et ses fichiers, et vous montre ce qui manque.</p>
+              </details>
+              <details>
+                <summary>
+                  <span>Puis-je transférer mes archives sur un autre ordinateur ?</span
+                  ><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+                    <circle cx="20" cy="20" r="20" fill="var(--ink)"></circle>
+                    <path d="M20 12v16M12 20h16" stroke="var(--bg)" stroke-width="3" stroke-linecap="round"></path>
+                  </svg>
+                </summary>
+                <p>Oui. Dans Réglages, exportez tout en ZIP. Sur l’autre ordinateur, installez TRAILS et importez ce ZIP depuis l’accueil.</p>
+              </details>
+              <details>
+                <summary>
+                  <span>En quelles langues existe-t-elle ?</span
+                  ><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+                    <circle cx="20" cy="20" r="20" fill="var(--ink)"></circle>
+                    <path d="M20 12v16M12 20h16" stroke="var(--bg)" stroke-width="3" stroke-linecap="round"></path>
+                  </svg>
+                </summary>
+                <p>Français, anglais, espagnol, allemand, italien, portugais du Brésil, chinois simplifié et russe. Elle suit la langue de votre Chrome, modifiable dans Réglages. Vos chats ne sont pas traduits.</p>
+              </details>
+            </div>
+            <div>
+              <details>
+                <summary>
+                  <span>Pourquoi seulement la conversation ouverte pour Gemini ?</span
+                  ><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+                    <circle cx="20" cy="20" r="20" fill="var(--ink)"></circle>
+                    <path d="M20 12v16M12 20h16" stroke="var(--bg)" stroke-width="3" stroke-linecap="round"></path>
+                  </svg>
+                </summary>
+                <p>Gemini n’offre pas d’historique lisible en entier. TRAILS enregistre ce que vous voyez sur la page, sans date par message ni versions. Pour enregistrer un autre chat, ouvrez-le d’abord.</p>
+              </details>
+              <details>
+                <summary>
+                  <span>Est-ce que quelque chose est supprimé dans ChatGPT, Claude ou Gemini ?</span
+                  ><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+                    <circle cx="20" cy="20" r="20" fill="var(--ink)"></circle>
+                    <path d="M20 12v16M12 20h16" stroke="var(--bg)" stroke-width="3" stroke-linecap="round"></path>
+                  </svg>
+                </summary>
+                <p>Non. TRAILS ne fait que lire. Et si vous supprimez un chat dans TRAILS, l’original reste dans son IA.</p>
+              </details>
+              <details>
+                <summary>
+                  <span>De quoi ai-je besoin pour l’utiliser ?</span
+                  ><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+                    <circle cx="20" cy="20" r="20" fill="var(--ink)"></circle>
+                    <path d="M20 12v16M12 20h16" stroke="var(--bg)" stroke-width="3" stroke-linecap="round"></path>
+                  </svg>
+                </summary>
+                <p>Chrome 116 ou plus récent sur un ordinateur, et une session ouverte dans l’IA à enregistrer.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bloque lima del final -->
+      <section class="sec fin">
+        <div class="w">
+          <div class="man li">
+            <svg class="art entra" viewBox="-560 -188 1120 376" fill="none" aria-hidden="true">
+              <path d="M-344 -240L-344 -96A50 50 0 0 0 -294 -46L0 -46" stroke="#fff" stroke-width="30"></path>
+              <path d="M-390 -240L-390 -96A96 96 0 0 0 -294 0L0 0" stroke="#fff" stroke-width="30"></path>
+              <path d="M-436 -240L-436 -96A142 142 0 0 0 -294 46L0 46" stroke="#fff" stroke-width="30"></path>
+              <g class="viaje n0"><circle cx="0" cy="0" r="21" fill="var(--chatgpt)"></circle></g>
+              <g class="viaje n1"><rect x="-19.32" y="-19.32" width="38.64" height="38.64" rx="9.24" fill="var(--claude)"></rect></g>
+              <g class="viaje n2">
+                <path
+                  d="M0 -16.22L19.74 16.96H-19.74Z"
+                  fill="var(--gemini)"
+                  stroke="var(--gemini)"
+                  stroke-width="5.88"
+                  stroke-linejoin="round"
+                ></path>
+              </g></svg
+            ><svg class="fring" width="280" height="280" viewBox="0 0 280 280" fill="none" aria-hidden="true">
+              <circle cx="140" cy="140" r="128" fill="#fff" stroke="var(--trk)" stroke-width="18"></circle>
+              <circle class="onda" cx="140" cy="140" r="128" stroke="#fff" stroke-width="18"></circle>
+              <g class="orb o0">
+                <circle cx="0" cy="0" r="23.8" fill="var(--bg)"></circle>
+                <circle cx="0" cy="0" r="17" fill="var(--chatgpt)"></circle>
+              </g>
+              <g class="orb o1">
+                <rect x="-21.9" y="-21.9" width="43.79" height="43.79" rx="10.47" fill="var(--bg)"></rect>
+                <rect x="-15.64" y="-15.64" width="31.28" height="31.28" rx="7.48" fill="var(--claude)"></rect>
+              </g>
+              <g class="orb o2">
+                <path d="M0 -22.47L24.61 18.9H-24.61Z" fill="var(--bg)" stroke="var(--bg)" stroke-width="7.33" stroke-linejoin="round"></path>
+                <path
+                  d="M0 -13.94L15.98 12.92H-15.98Z"
+                  fill="var(--gemini)"
+                  stroke="var(--gemini)"
+                  stroke-width="4.76"
+                  stroke-linejoin="round"
+                ></path>
+              </g>
+              <g transform="translate(140 140) scale(3.2) translate(-32 -33.7)" fill="none">
+                <path
+                  d="M17 19H45M31 19C31 31 20 29 20 39C20 45 24.5 48.5 30 48.5H37"
+                  stroke="var(--sign)"
+                  stroke-width="6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+                <circle cx="45" cy="48.5" r="5" fill="var(--trk)" class="fdot" data-fin="1"></circle>
+              </g>
+            </svg>
+            <h2>Chaque conversation laisse une trace</h2>
+            <p class="lead">Gardez la vôtre avant qu’elle ne se perde.</p>
+            <div class="act">
+              <a class="b lima big" href="mailto:support@kiwilator.com?subject=Pr%C3%A9venez-moi%20%C3%A0%20la%20sortie%20de%20TRAILS"
+                >Prévenez-moi à la sortie</a
+              ><a class="b borde big" href="#app">Revoir l’app</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+  <div class="w ft">
+    <div>
+      <a class="brand" href="index.html" aria-label="TRAILS, accueil"
+        ><svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="22" fill="#1FA37A"></rect>
+          <path
+            d="M17 19H45M31 19C31 31 20 29 20 39C20 45 24.5 48.5 30 48.5H37"
+            fill="none"
+            stroke="#fff"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+          <circle cx="45" cy="48.5" r="5" fill="#B9FF8C"></circle></svg
+        ><span>TR<b>AI</b>LS</span></a
+      >
+      <p>Une extension de <a class="ln" href="https://kiwilator.com/">Kiwilator Studios</a>, 2026.</p>
+    </div>
+    <nav aria-label="Pied de page">
+      <a href="privacy.html">Confidentialité</a><a href="support.html">Aide</a><a href="https://xabier89.github.io/UThread/">UThread</a
+      ><a href="mailto:support@kiwilator.com">support@kiwilator.com</a>
+    </nav>
+    <p class="leg">TRAILS n’est ni affiliée à OpenAI, Anthropic ou Google, ni approuvée par eux. ChatGPT, Claude et Gemini sont des marques de leurs propriétaires.</p>
+  </div>
+</footer>
+
+    <script id="textos" type="application/json">
+      {"guardando":"En cours","en-trails":"Dans TRAILS","modo-claro":"Passer en mode clair","modo-oscuro":"Passer en mode sombre","captura-guardar":"L’écran Enregistrer de TRAILS, avec la liste des dossiers ChatGPT","captura-inicio":"L’accueil de TRAILS avec des dossiers et des conversations de ChatGPT, Claude et Gemini","captura-leer":"Une conversation ouverte dans TRAILS, avec ses questions, ses fichiers et ses surlignages","captura-colecciones":"Les collections de TRAILS, par IA et par thème"}
+    </script>
+    <script src="../recursos/trails.js"></script>
+  </body>
+</html>

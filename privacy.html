@@ -1,9 +1,422 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy policy | TRAILS</title><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMjIiIGZpbGw9IiMxRkEzN0EiLz48cGF0aCBkPSJNMTcgMTlINDVNMzEgMTlDMzEgMzEgMjAgMjkgMjAgMzlDMjAgNDUgMjQuNSA0OC41IDMwIDQ4LjVIMzciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSI0NSIgY3k9IjQ4LjUiIHI9IjUiIGZpbGw9IiNCOUZGOEMiLz48L3N2Zz4=" type="image/svg+xml"><link rel="stylesheet" href="styles.css"></head><body><header class="doc-header"><nav class="wrap"><a class="brand" href="./"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMjIiIGZpbGw9IiMxRkEzN0EiLz48cGF0aCBkPSJNMTcgMTlINDVNMzEgMTlDMzEgMzEgMjAgMjkgMjAgMzlDMjAgNDUgMjQuNSA0OC41IDMwIDQ4LjVIMzciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSI0NSIgY3k9IjQ4LjUiIHI9IjUiIGZpbGw9IiNCOUZGOEMiLz48L3N2Zz4=" alt=""><span>TR<em>AI</em>LS</span></a><div class="navlinks"><a href="./">Home</a><a href="support.html">Support</a></div></nav></header><main class="doc"><p class="eyebrow">TRAILS by Kiwilator Studios</p><h1>Privacy policy</h1><p class="small">Version 1.1.1 · 21 December 2026 · pre-release policy</p><p>TRAILS is an independent Chrome extension that helps authenticated users preserve, organize, back up and audit their own AI conversations and authorized project content in a local archive. Its intended purpose is personal knowledge management, recordkeeping and history cleanup, not AI model training, third-party data harvesting, surveillance or unauthorized access. It is not affiliated with OpenAI, Anthropic or Google. This policy explains how the reviewed version handles data.</p>
-<h2>1. What TRAILS accesses, and why</h2><p>When you grant access and initiate capture, TRAILS reads information accessible through the selected AI service's signed-in web session. Data may include prompts, responses, conversation and project names, account or organization identifiers, message identifiers, timestamps, response versions, available project instructions and documents, attachments, images, artifacts and any personal or confidential information they contain.</p><p>To let you select material, TRAILS may retrieve and cache chat and project catalogs. It may read more catalog entries than you ultimately select. ChatGPT and Claude use their web application's internal endpoints; Gemini reads the open conversation's page. Availability and completeness vary. If you opt into scheduled capture, it can retrieve new or changed chats and project information across the available catalog of the connected ChatGPT or Claude account, not just previously selected chats, even if the TRAILS library is closed, while Chrome is running.</p>
-<h2>2. Authentication and permissions</h2><p>TRAILS uses your existing signed-in browser session. It does not ask for or store your passwords. Its ChatGPT adapter reads an existing session access token and keeps it in memory in the platform tab for authenticated requests. Claude uses the browser's session and an organization identifier; Gemini uses the open page and normal browser-managed credentials for eligible images.</p><p>Chrome requests optional permission for each supported service and relevant asset hosts. The extension requires storage, unlimitedStorage, scripting, alarms and sidePanel to manage local state, save large libraries, run bundled capture adapters, resume or schedule captures, and provide its side panel. Captures can only access supported host permissions. Disconnecting a service removes its optional Chrome permission; it does not erase existing archives. Disable schedules and stop active captures before disconnecting.</p>
-<h2>3. Local storage and retention</h2><p>TRAILS stores conversations, messages, resource metadata, deduplicated attachment bytes, project catalogs, collections, notes, highlights and settings in IndexedDB and local Chrome extension storage. The library persists between browser sessions. The interface language preference is stored locally, and your acknowledgment of the personal-use notice is recorded as a local setting. TRAILS does not operate a server to receive or store your archives, and the reviewed version does not contain advertising or independent analytics services.</p><p>Local library data and ordinary exports are not encrypted by TRAILS. Protect your device and browser profile, and use encrypted storage if needed. Data is retained until removed from the local extension or affected by browser data management.</p>
-<h2>4. Network requests and third parties</h2><p>Live capture necessarily communicates directly with the selected AI provider and may retrieve available file or image resources from its associated hosts. Those providers already process the corresponding content under their own privacy policies. TRAILS does not sell personal data or send your archive to a developer-operated collection server. TRAILS does not use your conversation contents to train AI models, for advertising or for credit decisions.</p><p>Links you choose to open can connect to external sites. The reviewed build displays HTML/SVG artifacts in a sandbox without direct extension API access. As a pre-release limitation, that sandbox is not explicitly restricted against all network requests; untrusted artifacts may initiate external requests. Likewise, an exported HTML document may contain remote image references. Do not open untrusted artifacts or HTML files until these behaviors are hardened.</p>
-<h2>5. Exports, imports and support</h2><p>Local exports are generated in your browser. ZIP exports may contain messages, the original available files, project data and structured JSON. Markdown, text, HTML, Word, PDF through Chrome printing and JSON are also supported, with format-specific limitations. Recipients of unencrypted exports can read their contents. TRAILS does not automatically upload exported files; your operating system or storage tools may synchronize them under your own settings.</p><p>Import only trusted ZIP or JSON archives. An optional copyable support report is generated locally. If you send it to the developer, review it first and remove private information. Do not send passwords, tokens or confidential conversation contents.</p>
-<h2>6. Deleting your data and withdrawing access</h2><p>Remove individual conversations from the library or use the data controls in Settings. Deleting an individual conversation removes its conversation, message and resource records, but this build can retain unreferenced attachment bytes and cached catalog entries. The clear-all operation also requires pre-release verification when another extension page or capture is active. For the strongest local removal, back up anything you want to keep, stop captures and schedules, then uninstall TRAILS and remove any independently downloaded files. Removing a local archive does not delete the original conversation on its AI platform.</p><p>Uninstalling the extension normally removes its extension-local storage. Downloaded files remain on your device until separately removed. Use Chrome extension settings to revoke optional access.</p>
-<h2>7. Limited Use</h2><p>TRAILS uses data to support its disclosed conversation-archiving purpose and is intended to adhere to the Chrome Web Store User Data Policy, including its Limited Use requirements. No sale, unrelated transfer, creditworthiness use or advertising use of archive data is intended. The welcome and Settings screens display a personal-use notice, which the main capture flow asks you to acknowledge before first use. Use TRAILS only to preserve your own conversations and other content you are authorized to retain, for local archiving, organization, backup and auditing. It is not intended for unauthorized access, surveillance, misuse, harvesting other people’s data or assembling AI training datasets. Follow applicable platform terms and organizational policies.</p>
-<h2>8. Contact and updates</h2><p>For privacy questions or requests, contact Kiwilator Studios at <a href="mailto:xclementemin@gmail.com">xclementemin@gmail.com</a>. Because the developer does not hold your captured archive, local data requests can normally be fulfilled through your own browser. This policy will be updated to reflect released behavior and any material changes.</p><p><a href="./">Back to TRAILS</a> · <a href="support.html">Support</a></p></main><footer><div class="wrap foot"><span>© 2026 Kiwilator Studios</span><div class="footlinks"><a href="./">Home</a><a href="support.html">Support</a></div></div></footer></body></html>
+<!doctype html>
+<html lang="en" data-raiz="">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy · TRAILS</title>
+    <meta name="description" content="What TRAILS reads, where it keeps it and how to delete it. Version 1.1.1, 21 December 2026, before launch." />
+    <meta property="og:title" content="Privacy · TRAILS" />
+    <meta property="og:description" content="What TRAILS reads, where it keeps it and how to delete it. Version 1.1.1, 21 December 2026, before launch." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://xabier89.github.io/trails/recursos/portada-en.png" />
+    <link rel="alternate" hreflang="en" href="https://xabier89.github.io/trails/privacy.html">
+    <link rel="alternate" hreflang="es" href="https://xabier89.github.io/trails/es/privacy.html">
+    <link rel="alternate" hreflang="fr" href="https://xabier89.github.io/trails/fr/privacy.html">
+    <link rel="alternate" hreflang="de" href="https://xabier89.github.io/trails/de/privacy.html">
+    <link rel="alternate" hreflang="x-default" href="https://xabier89.github.io/trails/privacy.html">
+    <link rel="icon" href="recursos/icono.svg" type="image/svg+xml" />
+    <link rel="icon" href="recursos/icono-48.png" sizes="48x48" />
+    <link rel="stylesheet" href="recursos/estilos.css" />
+  </head>
+  <body class="t" data-ref="root">
+    <script src="recursos/tema.js"></script>
+
+    <header class="top">
+  <div class="w">
+    <a class="brand" href="index.html" aria-label="TRAILS, home"
+      ><svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="22" fill="#1FA37A"></rect>
+        <path
+          d="M17 19H45M31 19C31 31 20 29 20 39C20 45 24.5 48.5 30 48.5H37"
+          fill="none"
+          stroke="#fff"
+          stroke-width="6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        ></path>
+        <circle cx="45" cy="48.5" r="5" fill="#B9FF8C"></circle></svg
+      ><span>TR<b>AI</b>LS</span></a
+    >
+    <nav class="nav" aria-label="Sections">
+      <a href="index.html#app">The app</a><a href="index.html#guarda">What it saves</a
+      ><a href="index.html#exportar">Export</a><a href="index.html#privacidad">Privacy</a
+      ><a href="support.html">Help</a>
+    </nav>
+    <details class="idioma"><summary aria-label="Change language"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>EN</span></summary><ul><li><a href="privacy.html" lang="en" hreflang="en" data-idioma="en" aria-current="true">English</a></li><li><a href="es/privacy.html" lang="es" hreflang="es" data-idioma="es">Español</a></li><li><a href="fr/privacy.html" lang="fr" hreflang="fr" data-idioma="fr">Français</a></li><li><a href="de/privacy.html" lang="de" hreflang="de" data-idioma="de">Deutsch</a></li></ul></details><button class="ib" aria-label="Switch to dark mode" data-clic="tema" data-atr="aria-label:temaTxt">
+      <svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-si="claro"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-si="oscuro" hidden><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></svg></button
+    ><button class="ib mb" aria-label="Menu" aria-expanded="false" data-clic="menu" data-atr="aria-expanded:abierto">
+      <svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+  </div>
+  <nav class="mnav" aria-label="Menu" data-si="abierto" hidden="">
+    <a href="index.html#app" data-clic="menu">The app</a><a href="index.html#guarda" data-clic="menu">What it saves</a
+    ><a href="index.html#exportar" data-clic="menu">Export</a><a href="index.html#privacidad" data-clic="menu">Privacy</a
+    ><a href="support.html">Help</a>
+  </nav>
+</header>
+    <main class="docu">
+      <div class="w">
+        <!-- Privacidad -->
+        <section class="tapa man me">
+          <h1>Privacy</h1>
+          <p class="lead">What TRAILS reads, where it keeps it and how to delete it. Version 1.1.1, 21 December 2026, before launch.</p>
+          <svg class="art tart" viewBox="0 0 560 380" fill="none" aria-hidden="true">
+            <path d="M620 116L346 116A50 50 0 0 0 296 166L296 300" stroke="var(--trk)" stroke-width="28"></path>
+            <path d="M620 70L346 70A96 96 0 0 0 250 166L250 300" stroke="var(--trk)" stroke-width="28"></path>
+            <path d="M620 24L346 24A142 142 0 0 0 204 166L204 300" stroke="var(--trk)" stroke-width="28"></path>
+            <g class="viaje j0">
+              <circle cx="0" cy="0" r="26.6" fill="var(--bg)"></circle>
+              <circle cx="0" cy="0" r="19" fill="var(--chatgpt)"></circle>
+            </g>
+            <g class="viaje j1">
+              <rect x="-24.47" y="-24.47" width="48.94" height="48.94" rx="11.7" fill="var(--bg)"></rect>
+              <rect x="-17.48" y="-17.48" width="34.96" height="34.96" rx="8.36" fill="var(--claude)"></rect>
+            </g>
+            <g class="viaje j2">
+              <path d="M0 -24.99L27.5 21.24H-27.5Z" fill="var(--bg)" stroke="var(--bg)" stroke-width="8.19" stroke-linejoin="round"></path>
+              <path d="M0 -15.58L17.86 14.44H-17.86Z" fill="var(--gemini)" stroke="var(--gemini)" stroke-width="5.32" stroke-linejoin="round"></path>
+            </g>
+            <circle cx="250" cy="278" r="88" fill="#fff" stroke="var(--trk)" stroke-width="14"></circle>
+            <g transform="translate(250 278) scale(2.2) translate(-32 -33.7)" fill="none">
+              <path
+                d="M17 19H45M31 19C31 31 20 29 20 39C20 45 24.5 48.5 30 48.5H37"
+                stroke="#1FA37A"
+                stroke-width="6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></path>
+              <circle cx="45" cy="48.5" r="5" fill="#B9FF8C"></circle>
+            </g>
+          </svg>
+        </section>
+        <ul class="res">
+          <li>
+            <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.500-3.200 7.600-8 9-4.800-1.400-8-4.500-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg><span>Nothing reaches us</span></h3>
+            <p>We have no server for your chats, and there are no ads or analytics in the extension.</p>
+          </li>
+          <li>
+            <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6c0-1.700 3.100-3 7-3s7 1.300 7 3v12c0 1.700-3.100 3-7 3s-7-1.300-7-3zM5 6c0 1.700 3.100 3 7 3s7-1.300 7-3M5 12c0 1.700 3.100 3 7 3s7-1.300 7-3"/></svg><span>It stays in your Chrome</span></h3>
+            <p>It’s kept in your profile’s local database, unencrypted, until you delete it.</p>
+          </li>
+          <li>
+            <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15.500" r="4.500"/><path d="M11.300 12.200L20 3.500M16 7.500l3 3"/></svg><span>You grant each permission</span></h3>
+            <p>Chrome asks for permission for each AI when you connect it, and you can withdraw it anytime.</p>
+          </li>
+        </ul>
+
+        <!-- Qué lee y para qué -->
+        <section class="blk n">
+          <details class="plg" data-p="0" open="">
+            <summary>
+              <h2>What it reads and why</h2>
+              <svg class="mas" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <circle cx="18" cy="18" r="18" fill="var(--soft)"></circle>
+                <path d="M18 11v14M11 18h14" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"></path>
+              </svg>
+            </summary>
+            <p class="lead">Only what’s needed to save your conversations. They may contain personal data, yours or other people’s, if you wrote it in the chat.</p>
+            <ul class="its pan">
+              <li>
+                <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11h-9l-5 4v-4H4z"/></svg><span>Messages</span></h3>
+                <p>Yours and the AI’s answers.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V3M6 17h3a7 7 0 0 0 7-7V8"/><circle cx="16" cy="5" r="2.4"/></svg><span>Versions</span></h3>
+                <p>The other answers it gave to the same question.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h6l2 2h10v11H3z"/></svg><span>Chats and projects</span></h3>
+                <p>Their names, identifiers and dates.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg><span>Documents</span></h3>
+                <p>The ones in your projects, with the instructions you gave.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4zM4 16l5-5 4 4 2-2 5 4"/></svg><span>Attachments and images</span></h3>
+                <p>The files that are part of the conversation.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg><span>Artifacts</span></h3>
+                <p>Any that appear in the conversation.</p>
+              </li>
+            </ul>
+            <ul class="its col3 raya">
+              <li>
+                <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg><span>The full list</span></h3>
+                <p>To show you your chats and projects, it may read and remember more entries than you end up choosing.</p>
+              </li>
+              <li>
+                <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4"/></svg><span>How it reads</span></h3>
+                <p>In ChatGPT and Claude it uses the same internal requests as their websites. In Gemini it reads the page of the open conversation.</p>
+              </li>
+              <li>
+                <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 11h16M8 3v4M16 3v4"/></svg><span>Automatic saving</span></h3>
+                <p>If you schedule it, it looks for anything new across the whole connected account while Chrome is open, even if the library isn’t in view.</p>
+              </li>
+            </ul>
+          </details>
+        </section>
+
+        <!-- Tu sesión y tus contraseñas -->
+        <section class="blk n">
+          <details class="plg" data-p="0" open="">
+            <summary>
+              <h2>Your session and your passwords</h2>
+              <svg class="mas" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <circle cx="18" cy="18" r="18" fill="var(--soft)"></circle>
+                <path d="M18 11v14M11 18h14" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"></path>
+              </svg>
+            </summary>
+            <p class="lead">TRAILS uses the session you’re already signed in to. It doesn’t ask for passwords or store them.</p>
+            <ul class="its col3 caja">
+              <li>
+                <h3><svg class="ic" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="var(--chatgpt)"/></svg><span>ChatGPT</span></h3>
+                <p>It reads the session’s access token and keeps it in memory, in the ChatGPT tab.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.88" y="1.88" width="20.24" height="20.24" rx="4.84" fill="var(--claude)"/></svg><span>Claude</span></h3>
+                <p>It uses the session in your browser and your organization’s identifier.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.58L22.34 20.96H1.66Z" fill="var(--gemini)" stroke="var(--gemini)" stroke-width="3.08" stroke-linejoin="round"/></svg><span>Gemini</span></h3>
+                <p>It reads the open page and, to bring over the images, uses the browser’s credentials.</p>
+              </li>
+            </ul>
+          </details>
+        </section>
+
+        <!-- Permisos de Chrome -->
+        <section class="blk n">
+          <details class="plg" data-p="0" open="">
+            <summary>
+              <h2>Chrome permissions</h2>
+              <svg class="mas" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <circle cx="18" cy="18" r="18" fill="var(--soft)"></circle>
+                <path d="M18 11v14M11 18h14" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"></path>
+              </svg>
+            </summary>
+            <p class="lead">Five come with the installation. Chrome asks for each AI’s only when you connect it.</p>
+            <ul class="its col5">
+              <li>
+                <h3>
+                  <svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6c0-1.700 3.100-3 7-3s7 1.300 7 3v12c0 1.700-3.100 3-7 3s-7-1.300-7-3zM5 6c0 1.700 3.100 3 7 3s7-1.300 7-3M5 12c0 1.700 3.100 3 7 3s7-1.300 7-3"/></svg><span><code>storage</code></span>
+                </h3>
+                <p>To store your settings and the state of whatever is running.</p>
+              </li>
+              <li>
+                <h3>
+                  <svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg><span><code>unlimitedStorage</code></span>
+                </h3>
+                <p>So that large libraries fit.</p>
+              </li>
+              <li>
+                <h3>
+                  <svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg><span><code>scripting</code></span>
+                </h3>
+                <p>To read your chats on each AI’s site when you save.</p>
+              </li>
+              <li>
+                <h3>
+                  <svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5v5h5M4.6 10A8 8 0 1 1 4 13.5M12 8v4.500l3 2"/></svg><span><code>alarms</code></span>
+                </h3>
+                <p>To resume a save or run it at the time you choose.</p>
+              </li>
+              <li>
+                <h3>
+                  <svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3zM14 5v14"/></svg><span><code>sidePanel</code></span>
+                </h3>
+                <p>To show TRAILS in the side panel.</p>
+              </li>
+            </ul>
+            <ul class="its col3 caja">
+              <li>
+                <h3><svg class="ic" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="var(--chatgpt)"/></svg><span>ChatGPT</span></h3>
+                <p><code>chatgpt.com</code> and, for the files, <code>oaiusercontent.com</code>.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.88" y="1.88" width="20.24" height="20.24" rx="4.84" fill="var(--claude)"/></svg><span>Claude</span></h3>
+                <p><code>claude.ai</code></p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.58L22.34 20.96H1.66Z" fill="var(--gemini)" stroke="var(--gemini)" stroke-width="3.08" stroke-linejoin="round"/></svg><span>Gemini</span></h3>
+                <p><code>gemini.google.com</code> and, for images, <code>googleusercontent.com</code>.</p>
+              </li>
+            </ul>
+            <p class="nota">Disconnecting an AI withdraws its permission but doesn’t delete what you’ve already saved. Before disconnecting it, stop any saves in progress and remove the scheduled ones.</p>
+          </details>
+        </section>
+
+        <!-- Dónde se guarda -->
+        <section class="blk n">
+          <details class="plg" data-p="0" open="">
+            <summary>
+              <h2>Where it’s kept</h2>
+              <svg class="mas" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <circle cx="18" cy="18" r="18" fill="var(--soft)"></circle>
+                <path d="M18 11v14M11 18h14" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"></path>
+              </svg>
+            </summary>
+            <ul class="its cartas">
+              <li>
+                <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6c0-1.700 3.100-3 7-3s7 1.300 7 3v12c0 1.700-3.100 3-7 3s-7-1.300-7-3zM5 6c0 1.700 3.100 3 7 3s7-1.300 7-3M5 12c0 1.700 3.100 3 7 3s7-1.300 7-3"/></svg><span>In your Chrome profile</span></h3>
+                <p>Conversations, files, collections, notes, highlights and settings stay in the extension’s local storage. They’re still there after you close the browser.</p>
+              </li>
+              <li>
+                <h3><svg class="ic tn" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11h14v9H5zM8 11V7.500a4 4 0 0 1 7.700-1.500"/></svg><span>Note: it’s not encrypted</span></h3>
+                <p>TRAILS encrypts neither the library nor what you export. Anyone who can use your Chrome profile or open those files can read them.</p>
+              </li>
+            </ul>
+          </details>
+        </section>
+
+        <!-- Con quién se comunica -->
+        <section class="blk n">
+          <details class="plg" data-p="0" open="">
+            <summary>
+              <h2>Who it talks to</h2>
+              <svg class="mas" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <circle cx="18" cy="18" r="18" fill="var(--soft)"></circle>
+                <path d="M18 11v14M11 18h14" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"></path>
+              </svg>
+            </summary>
+            <ul class="its col2">
+              <li>
+                <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4"/></svg><span>With the AI you choose</span></h3>
+                <p>When saving, TRAILS talks to it directly and downloads files from its servers. What each one does with your data is set out in its own policy.</p>
+              </li>
+              <li>
+                <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.500-3.200 7.600-8 9-4.800-1.400-8-4.500-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg><span>Not with us</span></h3>
+                <p>We don’t sell personal data, we don’t send your archive to a server of ours, and we don’t use your conversations to train AI, for advertising or for credit decisions.</p>
+              </li>
+            </ul>
+          </details>
+          <ul class="its caja osc">
+            <li>
+              <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l9.500 16h-19zM12 10v5M12 17.500h.01"/></svg><span>A limitation we know about</span></h3>
+              <p>An artifact’s preview opens isolated from the extension, but that isolation doesn’t yet block every internet connection. A malicious artifact could make external requests, and an exported HTML file may contain remote images. Until we fix it, don’t open any you don’t trust.</p>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Exportar, importar y pedir ayuda -->
+        <section class="blk n">
+          <details class="plg" data-p="0" open="">
+            <summary>
+              <h2>Exporting, importing and getting help</h2>
+              <svg class="mas" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <circle cx="18" cy="18" r="18" fill="var(--soft)"></circle>
+                <path d="M18 11v14M11 18h14" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"></path>
+              </svg>
+            </summary>
+            <ul class="its col3">
+              <li>
+                <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M4 20h16"/></svg><span>Export</span></h3>
+                <p>The files are created in your browser and TRAILS doesn’t upload them anywhere. If your downloads folder syncs to a cloud, they’ll go with it.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V5M7 9l5-5 5 5M4 20h16"/></svg><span>Import</span></h3>
+                <p>Only import ZIP and JSON files you trust.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11h-9l-5 4v-4H4z"/></svg><span>Support report</span></h3>
+                <p>It’s generated on your computer. Read it before sending it and remove anything private. Don’t send us passwords, tokens or confidential conversations.</p>
+              </li>
+            </ul>
+          </details>
+        </section>
+
+        <!-- Cómo borrar tus datos -->
+        <section class="blk n">
+          <details class="plg" data-p="0" open="">
+            <summary>
+              <h2>How to delete your data</h2>
+              <svg class="mas" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <circle cx="18" cy="18" r="18" fill="var(--soft)"></circle>
+                <path d="M18 11v14M11 18h14" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"></path>
+              </svg>
+            </summary>
+            <p class="lead">Delete a conversation from the library, or everything in Settings. Its messages and records go, but in this version unused copies of files and entries in the chat list may remain. For a more thorough clean-up:</p>
+            <ol class="pasos">
+              <li><b>1</b><span>Export whatever you want to keep.</span></li>
+              <li><b>2</b><span>Stop any saves in progress.</span></li>
+              <li><b>3</b><span>Uninstall TRAILS from your Chrome.</span></li>
+              <li><b>4</b><span>Delete any downloads you made.</span></li>
+            </ol>
+            <p class="nota">None of this deletes the original conversations in ChatGPT, Claude or Gemini.</p>
+          </details>
+        </section>
+
+        <!-- Uso personal y limitado -->
+        <section class="blk n">
+          <details class="plg" data-p="0" open="">
+            <summary>
+              <h2>Personal and limited use</h2>
+              <svg class="mas" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <circle cx="18" cy="18" r="18" fill="var(--soft)"></circle>
+                <path d="M18 11v14M11 18h14" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"></path>
+              </svg>
+            </summary>
+            <p class="lead">Data is used only to archive your conversations. TRAILS is designed to comply with the Chrome Web Store User Data Policy, including its Limited Use requirements.</p>
+            <ul class="its col2">
+              <li>
+                <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Use it for what’s yours</span></h3>
+                <p>Your own conversations, or content you have permission to save.</p>
+              </li>
+              <li>
+                <h3><svg class="ic tn" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>It’s not for</span></h3>
+                <p>Getting into other people’s accounts, monitoring people, collecting their data or building datasets to train AI.</p>
+              </li>
+            </ul>
+          </details>
+        </section>
+
+        <!-- Contacto y cambios -->
+        <section class="cierre man li">
+          <h2>Contact and changes</h2>
+          <ul class="its col2">
+            <li>
+              <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg><span>Write to us</span></h3>
+              <p>It’s made by Kiwilator Studios, at <a class="ln" href="mailto:support@kiwilator.com">support@kiwilator.com</a>. Since we don’t have your archive, almost anything you want to do with your data is done from your browser.</p>
+            </li>
+            <li>
+              <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5v5h5M4.6 10A8 8 0 1 1 4 13.5M12 8v4.500l3 2"/></svg><span>If something changes</span></h3>
+              <p>If the extension changes what it reads or what it keeps, we’ll update this page and its date.</p>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+    <footer>
+  <div class="w ft">
+    <div>
+      <a class="brand" href="index.html" aria-label="TRAILS, home"
+        ><svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="22" fill="#1FA37A"></rect>
+          <path
+            d="M17 19H45M31 19C31 31 20 29 20 39C20 45 24.5 48.5 30 48.5H37"
+            fill="none"
+            stroke="#fff"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+          <circle cx="45" cy="48.5" r="5" fill="#B9FF8C"></circle></svg
+        ><span>TR<b>AI</b>LS</span></a
+      >
+      <p>An extension by <a class="ln" href="https://kiwilator.com/">Kiwilator Studios</a>, 2026.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy</a><a href="support.html">Help</a><a href="https://xabier89.github.io/UThread/">UThread</a
+      ><a href="mailto:support@kiwilator.com">support@kiwilator.com</a>
+    </nav>
+    <p class="leg">TRAILS is not affiliated with or endorsed by OpenAI, Anthropic or Google. ChatGPT, Claude and Gemini are trademarks of their owners.</p>
+  </div>
+</footer>
+
+    <script id="textos" type="application/json">
+      {"guardando":"Saving","en-trails":"In TRAILS","modo-claro":"Switch to light mode","modo-oscuro":"Switch to dark mode","captura-guardar":"The Save screen in TRAILS, with the list of ChatGPT folders","captura-inicio":"TRAILS Home with folders and conversations from ChatGPT, Claude and Gemini","captura-leer":"A conversation open in TRAILS, with its questions, files and highlights","captura-colecciones":"Collections in TRAILS, by AI and by topic"}
+    </script>
+    <script src="recursos/trails.js"></script>
+  </body>
+</html>

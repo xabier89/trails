@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="es" data-raiz="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacidad · TRAILS</title>
+    <meta name="description" content="Qué lee TRAILS, dónde lo guarda y cómo borrarlo. Versión 1.1.1, 21 de diciembre de 2026, previa al lanzamiento." />
+    <meta property="og:title" content="Privacidad · TRAILS" />
+    <meta property="og:description" content="Qué lee TRAILS, dónde lo guarda y cómo borrarlo. Versión 1.1.1, 21 de diciembre de 2026, previa al lanzamiento." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://xabier89.github.io/trails/recursos/portada-es.png" />
+    <link rel="alternate" hreflang="en" href="https://xabier89.github.io/trails/privacy.html">
+    <link rel="alternate" hreflang="es" href="https://xabier89.github.io/trails/es/privacy.html">
+    <link rel="alternate" hreflang="fr" href="https://xabier89.github.io/trails/fr/privacy.html">
+    <link rel="alternate" hreflang="de" href="https://xabier89.github.io/trails/de/privacy.html">
+    <link rel="alternate" hreflang="x-default" href="https://xabier89.github.io/trails/privacy.html">
+    <link rel="icon" href="../recursos/icono.svg" type="image/svg+xml" />
+    <link rel="icon" href="../recursos/icono-48.png" sizes="48x48" />
+    <link rel="stylesheet" href="../recursos/estilos.css" />
+  </head>
+  <body class="t" data-ref="root">
+    <script src="../recursos/tema.js"></script>
+
+    <header class="top">
+  <div class="w">
+    <a class="brand" href="index.html" aria-label="TRAILS, inicio"
+      ><svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="22" fill="#1FA37A"></rect>
+        <path
+          d="M17 19H45M31 19C31 31 20 29 20 39C20 45 24.5 48.5 30 48.5H37"
+          fill="none"
+          stroke="#fff"
+          stroke-width="6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        ></path>
+        <circle cx="45" cy="48.5" r="5" fill="#B9FF8C"></circle></svg
+      ><span>TR<b>AI</b>LS</span></a
+    >
+    <nav class="nav" aria-label="Secciones">
+      <a href="index.html#app">La app</a><a href="index.html#guarda">Qué guarda</a
+      ><a href="index.html#exportar">Exportar</a><a href="index.html#privacidad">Privacidad</a
+      ><a href="support.html">Ayuda</a>
+    </nav>
+    <details class="idioma"><summary aria-label="Cambiar de idioma"><svg class="ic" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>ES</span></summary><ul><li><a href="../privacy.html" lang="en" hreflang="en" data-idioma="en">English</a></li><li><a href="../es/privacy.html" lang="es" hreflang="es" data-idioma="es" aria-current="true">Español</a></li><li><a href="../fr/privacy.html" lang="fr" hreflang="fr" data-idioma="fr">Français</a></li><li><a href="../de/privacy.html" lang="de" hreflang="de" data-idioma="de">Deutsch</a></li></ul></details><button class="ib" aria-label="Cambiar a modo oscuro" data-clic="tema" data-atr="aria-label:temaTxt">
+      <svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-si="claro"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-si="oscuro" hidden><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></svg></button
+    ><button class="ib mb" aria-label="Menú" aria-expanded="false" data-clic="menu" data-atr="aria-expanded:abierto">
+      <svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+  </div>
+  <nav class="mnav" aria-label="Menú" data-si="abierto" hidden="">
+    <a href="index.html#app" data-clic="menu">La app</a><a href="index.html#guarda" data-clic="menu">Qué guarda</a
+    ><a href="index.html#exportar" data-clic="menu">Exportar</a><a href="index.html#privacidad" data-clic="menu">Privacidad</a
+    ><a href="support.html">Ayuda</a>
+  </nav>
+</header>
+    <main class="docu">
+      <div class="w">
+        <!-- Privacidad -->
+        <section class="tapa man me">
+          <h1>Privacidad</h1>
+          <p class="lead">Qué lee TRAILS, dónde lo guarda y cómo borrarlo. Versión 1.1.1, 21 de diciembre de 2026, previa al lanzamiento.</p>
+          <svg class="art tart" viewBox="0 0 560 380" fill="none" aria-hidden="true">
+            <path d="M620 116L346 116A50 50 0 0 0 296 166L296 300" stroke="var(--trk)" stroke-width="28"></path>
+            <path d="M620 70L346 70A96 96 0 0 0 250 166L250 300" stroke="var(--trk)" stroke-width="28"></path>
+            <path d="M620 24L346 24A142 142 0 0 0 204 166L204 300" stroke="var(--trk)" stroke-width="28"></path>
+            <g class="viaje j0">
+              <circle cx="0" cy="0" r="26.6" fill="var(--bg)"></circle>
+              <circle cx="0" cy="0" r="19" fill="var(--chatgpt)"></circle>
+            </g>
+            <g class="viaje j1">
+              <rect x="-24.47" y="-24.47" width="48.94" height="48.94" rx="11.7" fill="var(--bg)"></rect>
+              <rect x="-17.48" y="-17.48" width="34.96" height="34.96" rx="8.36" fill="var(--claude)"></rect>
+            </g>
+            <g class="viaje j2">
+              <path d="M0 -24.99L27.5 21.24H-27.5Z" fill="var(--bg)" stroke="var(--bg)" stroke-width="8.19" stroke-linejoin="round"></path>
+              <path d="M0 -15.58L17.86 14.44H-17.86Z" fill="var(--gemini)" stroke="var(--gemini)" stroke-width="5.32" stroke-linejoin="round"></path>
+            </g>
+            <circle cx="250" cy="278" r="88" fill="#fff" stroke="var(--trk)" stroke-width="14"></circle>
+            <g transform="translate(250 278) scale(2.2) translate(-32 -33.7)" fill="none">
+              <path
+                d="M17 19H45M31 19C31 31 20 29 20 39C20 45 24.5 48.5 30 48.5H37"
+                stroke="#1FA37A"
+                stroke-width="6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></path>
+              <circle cx="45" cy="48.5" r="5" fill="#B9FF8C"></circle>
+            </g>
+          </svg>
+        </section>
+        <ul class="res">
+          <li>
+            <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.500-3.200 7.600-8 9-4.800-1.400-8-4.500-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg><span>No nos llega nada</span></h3>
+            <p>No hay un servidor nuestro para tus chats, ni anuncios, ni analítica en la extensión.</p>
+          </li>
+          <li>
+            <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6c0-1.700 3.100-3 7-3s7 1.300 7 3v12c0 1.700-3.100 3-7 3s-7-1.300-7-3zM5 6c0 1.700 3.100 3 7 3s7-1.300 7-3M5 12c0 1.700 3.100 3 7 3s7-1.300 7-3"/></svg><span>Queda en tu Chrome</span></h3>
+            <p>Se guarda en la base de datos local de tu perfil, sin cifrar, hasta que lo borres tú.</p>
+          </li>
+          <li>
+            <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15.500" r="4.500"/><path d="M11.300 12.200L20 3.500M16 7.500l3 3"/></svg><span>Tú das cada permiso</span></h3>
+            <p>Chrome te pide permiso para cada IA al conectarla, y lo puedes retirar cuando quieras.</p>
+          </li>
+        </ul>
+
+        <!-- Qué lee y para qué -->
+        <section class="blk n">
+          <details class="plg" data-p="0" open="">
+            <summary>
+              <h2>Qué lee y para qué</h2>
+              <svg class="mas" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <circle cx="18" cy="18" r="18" fill="var(--soft)"></circle>
+                <path d="M18 11v14M11 18h14" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"></path>
+              </svg>
+            </summary>
+            <p class="lead">Solo lo que hace falta para guardar tus conversaciones. Ahí puede haber datos personales, tuyos o de otros, si los escribiste en el chat.</p>
+            <ul class="its pan">
+              <li>
+                <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11h-9l-5 4v-4H4z"/></svg><span>Mensajes</span></h3>
+                <p>Los tuyos y las respuestas de la IA.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V3M6 17h3a7 7 0 0 0 7-7V8"/><circle cx="16" cy="5" r="2.4"/></svg><span>Versiones</span></h3>
+                <p>Las otras respuestas que te dio a la misma pregunta.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h6l2 2h10v11H3z"/></svg><span>Chats y proyectos</span></h3>
+                <p>Sus nombres, sus identificadores y sus fechas.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg><span>Documentos</span></h3>
+                <p>Los de tus proyectos, con las instrucciones que les diste.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4zM4 16l5-5 4 4 2-2 5 4"/></svg><span>Adjuntos e imágenes</span></h3>
+                <p>Los archivos que forman parte de la conversación.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg><span>Artefactos</span></h3>
+                <p>Los que haya dentro de la conversación.</p>
+              </li>
+            </ul>
+            <ul class="its col3 raya">
+              <li>
+                <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg><span>Lista completa</span></h3>
+                <p>Para enseñarte tus chats y proyectos, puede leer y recordar más entradas de las que acabes eligiendo.</p>
+              </li>
+              <li>
+                <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4"/></svg><span>Cómo lo lee</span></h3>
+                <p>En ChatGPT y Claude usa las mismas peticiones internas que sus webs. En Gemini lee la página de la conversación abierta.</p>
+              </li>
+              <li>
+                <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 11h16M8 3v4M16 3v4"/></svg><span>Guardado automático</span></h3>
+                <p>Si lo programas, busca novedades en toda la cuenta conectada mientras Chrome esté abierto, aunque no tengas la biblioteca a la vista.</p>
+              </li>
+            </ul>
+          </details>
+        </section>
+
+        <!-- Tu sesión y tus contraseñas -->
+        <section class="blk n">
+          <details class="plg" data-p="0" open="">
+            <summary>
+              <h2>Tu sesión y tus contraseñas</h2>
+              <svg class="mas" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <circle cx="18" cy="18" r="18" fill="var(--soft)"></circle>
+                <path d="M18 11v14M11 18h14" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"></path>
+              </svg>
+            </summary>
+            <p class="lead">TRAILS usa la sesión que ya tienes iniciada. No pide contraseñas ni las guarda.</p>
+            <ul class="its col3 caja">
+              <li>
+                <h3><svg class="ic" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="var(--chatgpt)"/></svg><span>ChatGPT</span></h3>
+                <p>Lee el token de acceso de la sesión y lo mantiene en memoria, en la pestaña de ChatGPT.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.88" y="1.88" width="20.24" height="20.24" rx="4.84" fill="var(--claude)"/></svg><span>Claude</span></h3>
+                <p>Usa la sesión iniciada en el navegador y el identificador de tu organización.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.58L22.34 20.96H1.66Z" fill="var(--gemini)" stroke="var(--gemini)" stroke-width="3.08" stroke-linejoin="round"/></svg><span>Gemini</span></h3>
+                <p>Lee la página abierta y, para traer las imágenes, usa las credenciales del navegador.</p>
+              </li>
+            </ul>
+          </details>
+        </section>
+
+        <!-- Permisos de Chrome -->
+        <section class="blk n">
+          <details class="plg" data-p="0" open="">
+            <summary>
+              <h2>Permisos de Chrome</h2>
+              <svg class="mas" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <circle cx="18" cy="18" r="18" fill="var(--soft)"></circle>
+                <path d="M18 11v14M11 18h14" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"></path>
+              </svg>
+            </summary>
+            <p class="lead">Cinco vienen con la instalación. Los de cada IA los pide Chrome solo cuando la conectas.</p>
+            <ul class="its col5">
+              <li>
+                <h3>
+                  <svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6c0-1.700 3.100-3 7-3s7 1.300 7 3v12c0 1.700-3.100 3-7 3s-7-1.300-7-3zM5 6c0 1.700 3.100 3 7 3s7-1.300 7-3M5 12c0 1.700 3.100 3 7 3s7-1.300 7-3"/></svg><span><code>storage</code></span>
+                </h3>
+                <p>Guardar los ajustes y el estado de lo que está en marcha.</p>
+              </li>
+              <li>
+                <h3>
+                  <svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg><span><code>unlimitedStorage</code></span>
+                </h3>
+                <p>Que quepan bibliotecas grandes.</p>
+              </li>
+              <li>
+                <h3>
+                  <svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg><span><code>scripting</code></span>
+                </h3>
+                <p>Leer tus chats en la web de cada IA cuando guardas.</p>
+              </li>
+              <li>
+                <h3>
+                  <svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5v5h5M4.6 10A8 8 0 1 1 4 13.5M12 8v4.500l3 2"/></svg><span><code>alarms</code></span>
+                </h3>
+                <p>Reanudar un guardado o hacerlo a la hora que elijas.</p>
+              </li>
+              <li>
+                <h3>
+                  <svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3zM14 5v14"/></svg><span><code>sidePanel</code></span>
+                </h3>
+                <p>Enseñar TRAILS en el panel lateral.</p>
+              </li>
+            </ul>
+            <ul class="its col3 caja">
+              <li>
+                <h3><svg class="ic" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="var(--chatgpt)"/></svg><span>ChatGPT</span></h3>
+                <p><code>chatgpt.com</code> y, para los archivos, <code>oaiusercontent.com</code>.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.88" y="1.88" width="20.24" height="20.24" rx="4.84" fill="var(--claude)"/></svg><span>Claude</span></h3>
+                <p><code>claude.ai</code></p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.58L22.34 20.96H1.66Z" fill="var(--gemini)" stroke="var(--gemini)" stroke-width="3.08" stroke-linejoin="round"/></svg><span>Gemini</span></h3>
+                <p><code>gemini.google.com</code> y, para las imágenes, <code>googleusercontent.com</code>.</p>
+              </li>
+            </ul>
+            <p class="nota">Desconectar una IA retira su permiso, pero no borra lo que ya guardaste. Antes de desconectarla, para los guardados en marcha y quita los programados.</p>
+          </details>
+        </section>
+
+        <!-- Dónde se guarda -->
+        <section class="blk n">
+          <details class="plg" data-p="0" open="">
+            <summary>
+              <h2>Dónde se guarda</h2>
+              <svg class="mas" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <circle cx="18" cy="18" r="18" fill="var(--soft)"></circle>
+                <path d="M18 11v14M11 18h14" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"></path>
+              </svg>
+            </summary>
+            <ul class="its cartas">
+              <li>
+                <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6c0-1.700 3.100-3 7-3s7 1.300 7 3v12c0 1.700-3.100 3-7 3s-7-1.300-7-3zM5 6c0 1.700 3.100 3 7 3s7-1.300 7-3M5 12c0 1.700 3.100 3 7 3s7-1.300 7-3"/></svg><span>En tu perfil de Chrome</span></h3>
+                <p>Conversaciones, archivos, colecciones, notas, subrayados y ajustes se quedan en el almacenamiento local de la extensión. Siguen ahí al cerrar el navegador.</p>
+              </li>
+              <li>
+                <h3><svg class="ic tn" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11h14v9H5zM8 11V7.500a4 4 0 0 1 7.700-1.500"/></svg><span>Ojo, no va cifrado</span></h3>
+                <p>TRAILS no cifra ni la biblioteca ni lo que exportas. Quien pueda usar tu perfil de Chrome o abrir esos archivos puede leerlos.</p>
+              </li>
+            </ul>
+          </details>
+        </section>
+
+        <!-- Con quién se comunica -->
+        <section class="blk n">
+          <details class="plg" data-p="0" open="">
+            <summary>
+              <h2>Con quién se comunica</h2>
+              <svg class="mas" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <circle cx="18" cy="18" r="18" fill="var(--soft)"></circle>
+                <path d="M18 11v14M11 18h14" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"></path>
+              </svg>
+            </summary>
+            <ul class="its col2">
+              <li>
+                <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4"/></svg><span>Con la IA que elijas</span></h3>
+                <p>Al guardar, TRAILS habla directamente con ella y descarga los archivos de sus servidores. Qué hace cada una con tus datos lo dice su propia política.</p>
+              </li>
+              <li>
+                <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.500-3.200 7.600-8 9-4.800-1.400-8-4.500-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg><span>Con nosotros, no</span></h3>
+                <p>No vendemos datos personales, no enviamos tu archivo a un servidor nuestro y no usamos tus conversaciones para entrenar IA, para publicidad ni para decisiones de crédito.</p>
+              </li>
+            </ul>
+          </details>
+          <ul class="its caja osc">
+            <li>
+              <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l9.500 16h-19zM12 10v5M12 17.500h.01"/></svg><span>Una limitación que conocemos</span></h3>
+              <p>La vista previa de un artefacto se abre aislada de la extensión, pero ese aislamiento todavía no bloquea todas las conexiones a internet. Un artefacto malicioso podría hacer peticiones externas, y un HTML exportado puede llevar imágenes remotas. Hasta que lo corrijamos, no abras los que no sean de confianza.</p>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Exportar, importar y pedir ayuda -->
+        <section class="blk n">
+          <details class="plg" data-p="0" open="">
+            <summary>
+              <h2>Exportar, importar y pedir ayuda</h2>
+              <svg class="mas" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <circle cx="18" cy="18" r="18" fill="var(--soft)"></circle>
+                <path d="M18 11v14M11 18h14" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"></path>
+              </svg>
+            </summary>
+            <ul class="its col3">
+              <li>
+                <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M4 20h16"/></svg><span>Exportar</span></h3>
+                <p>Los archivos se crean en tu navegador y TRAILS no los sube a ningún sitio. Si tu carpeta de descargas se sincroniza con una nube, irán con ella.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V5M7 9l5-5 5 5M4 20h16"/></svg><span>Importar</span></h3>
+                <p>Importa solo ZIP y JSON de confianza.</p>
+              </li>
+              <li>
+                <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11h-9l-5 4v-4H4z"/></svg><span>Informe de ayuda</span></h3>
+                <p>Se genera en tu ordenador. Léelo antes de enviarlo y quita lo que sea privado. No nos mandes contraseñas, tokens ni conversaciones confidenciales.</p>
+              </li>
+            </ul>
+          </details>
+        </section>
+
+        <!-- Cómo borrar tus datos -->
+        <section class="blk n">
+          <details class="plg" data-p="0" open="">
+            <summary>
+              <h2>Cómo borrar tus datos</h2>
+              <svg class="mas" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <circle cx="18" cy="18" r="18" fill="var(--soft)"></circle>
+                <path d="M18 11v14M11 18h14" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"></path>
+              </svg>
+            </summary>
+            <p class="lead">Elimina una conversación desde la biblioteca o bórralo todo en Ajustes. Se van sus mensajes y sus registros, pero en esta versión pueden quedar copias de archivos sin usar y entradas de la lista de chats. Para una limpieza más completa:</p>
+            <ol class="pasos">
+              <li><b>1</b><span>Exporta lo que quieras conservar.</span></li>
+              <li><b>2</b><span>Para los guardados que estén en marcha.</span></li>
+              <li><b>3</b><span>Desinstala TRAILS de tu Chrome.</span></li>
+              <li><b>4</b><span>Borra las descargas que hayas hecho.</span></li>
+            </ol>
+            <p class="nota">Nada de esto borra las conversaciones originales de ChatGPT, Claude o Gemini.</p>
+          </details>
+        </section>
+
+        <!-- Uso personal y limitado -->
+        <section class="blk n">
+          <details class="plg" data-p="0" open="">
+            <summary>
+              <h2>Uso personal y limitado</h2>
+              <svg class="mas" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <circle cx="18" cy="18" r="18" fill="var(--soft)"></circle>
+                <path d="M18 11v14M11 18h14" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"></path>
+              </svg>
+            </summary>
+            <p class="lead">Los datos se usan solo para archivar tus conversaciones. TRAILS se diseña para cumplir la política de datos de usuario de la Chrome Web Store, incluidos sus requisitos de uso limitado.</p>
+            <ul class="its col2">
+              <li>
+                <h3><svg class="ic tv" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Úsalo con lo tuyo</span></h3>
+                <p>Tus propias conversaciones o contenido que tengas permiso para guardar.</p>
+              </li>
+              <li>
+                <h3><svg class="ic tn" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>No sirve para</span></h3>
+                <p>Entrar en cuentas ajenas, vigilar a otras personas, recoger sus datos ni crear conjuntos de datos para entrenar IA.</p>
+              </li>
+            </ul>
+          </details>
+        </section>
+
+        <!-- Contacto y cambios -->
+        <section class="cierre man li">
+          <h2>Contacto y cambios</h2>
+          <ul class="its col2">
+            <li>
+              <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg><span>Escríbenos</span></h3>
+              <p>Lo hace Kiwilator Studios, en <a class="ln" href="mailto:support@kiwilator.com">support@kiwilator.com</a>. Como no tenemos tu archivo, casi todo lo que quieras hacer con tus datos se hace desde tu navegador.</p>
+            </li>
+            <li>
+              <h3><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5v5h5M4.6 10A8 8 0 1 1 4 13.5M12 8v4.500l3 2"/></svg><span>Si algo cambia</span></h3>
+              <p>Si la extensión cambia lo que lee o lo que guarda, cambiaremos esta página y su fecha.</p>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+    <footer>
+  <div class="w ft">
+    <div>
+      <a class="brand" href="index.html" aria-label="TRAILS, inicio"
+        ><svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="22" fill="#1FA37A"></rect>
+          <path
+            d="M17 19H45M31 19C31 31 20 29 20 39C20 45 24.5 48.5 30 48.5H37"
+            fill="none"
+            stroke="#fff"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+          <circle cx="45" cy="48.5" r="5" fill="#B9FF8C"></circle></svg
+        ><span>TR<b>AI</b>LS</span></a
+      >
+      <p>Una extensión de <a class="ln" href="https://kiwilator.com/">Kiwilator Studios</a>, 2026.</p>
+    </div>
+    <nav aria-label="Pie">
+      <a href="privacy.html">Privacidad</a><a href="support.html">Ayuda</a><a href="https://xabier89.github.io/UThread/">UThread</a
+      ><a href="mailto:support@kiwilator.com">support@kiwilator.com</a>
+    </nav>
+    <p class="leg">TRAILS no está afiliada a OpenAI, Anthropic ni Google, ni cuenta con su aval. ChatGPT, Claude y Gemini son marcas de sus dueños.</p>
+  </div>
+</footer>
+
+    <script id="textos" type="application/json">
+      {"guardando":"Guardando","en-trails":"En TRAILS","modo-claro":"Cambiar a modo claro","modo-oscuro":"Cambiar a modo oscuro","captura-guardar":"Pantalla Guardar de TRAILS con la lista de carpetas de ChatGPT","captura-inicio":"Inicio de TRAILS con carpetas y conversaciones de ChatGPT, Claude y Gemini","captura-leer":"Una conversación abierta en TRAILS, con sus preguntas, archivos y subrayados","captura-colecciones":"Colecciones de TRAILS, por IA y por tema"}
+    </script>
+    <script src="../recursos/trails.js"></script>
+  </body>
+</html>
